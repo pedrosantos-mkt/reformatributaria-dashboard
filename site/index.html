@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Reforma Tributária — Metas de Performance</title>
+<meta name="claude:search" content="Painel de metas de performance da captação da Reunião Emergencial da Reforma Tributária (19 de janeiro). Mostra funil de mídia até lead qualificado, projeção no ritmo atual, dia a dia, campanhas, público quente e frio, vídeo e estático, páginas, faixa de faturamento e criativos, com filtro de período. Visual da página da Reforma Tributária: preto, vermelho e azul-aço, com tema claro opcional. Dashboard de tráfego pago de lançamento.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500..900&family=Geist+Mono:wght@400..700&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400&family=Public+Sans:wght@400..700&display=swap" rel="stylesheet">
+<style>
+/* Design system das páginas da Reforma Tributária (ricardonunes.grupor1.com/reformatributaria, -v2, -v3, -v4):
+   preto #0D0D0D, cartão #111418, vermelho #E80B0B (marca) / #EF3340 (destaque) / #C4160D (faixa), vinho #710912,
+   azul-aço #8C9DB3 / #B4C1D1 (rótulos), verde de ação #00F000, papel #F1F3F6 (tema claro);
+   Newsreader (títulos, destaque em itálico vermelho), Public Sans (texto), Geist Mono (rótulos e números), Bodoni Moda 900 (numerais). */
+:root{
+  --bg:#0D0D0D;--bg2:#0E1013;--card:#111418;--card2:#171B21;--line:rgba(255,255,255,.10);--line2:rgba(255,255,255,.16);
+  --tx:#fff;--tx2:rgba(255,255,255,.78);--tx3:rgba(255,255,255,.56);
+  --gold:#8C9DB3;--gold2:#B4C1D1;--goldbg:rgba(140,157,179,.12);--onacc:#0D0D0D;
+  --vinho:#710912;--mate:#E80B0B;--dest:#EF3340;--acao:#00F000;--acao-h:#3CFF3C;
+  --grad:linear-gradient(92deg,#C4160D 0%,#EF3340 100%);
+  --good:#00F000;--goodbg:rgba(0,240,0,.12);--bad:#FF6B5E;--badbg:rgba(255,107,94,.14);
+  --ft:"Newsreader","Begum",Georgia,serif;--fb:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --fm:"Geist Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;--logo:"Bodoni Moda","Didot","Bodoni 72",serif;
+}
+:root[data-theme="light"]{
+  --bg:#F1F3F6;--bg2:#F1F3F6;--card:#fff;--card2:#fff;--line:rgba(13,13,13,.10);--line2:rgba(13,13,13,.18);
+  --tx:#0D0D0D;--tx2:rgba(13,13,13,.72);--tx3:#666;--gold:#710912;--gold2:#710912;--goldbg:rgba(113,9,18,.08);--onacc:#fff;--mate:#C4160D;--dest:#C4160D;
+  --good:#0B8A26;--goodbg:rgba(11,138,38,.10);--bad:#B3141C;--badbg:rgba(179,20,28,.09);
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{overflow-x:hidden}
+body{background:var(--bg);color:var(--tx);font:14px/1.5 var(--fb);letter-spacing:-.01em;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.mono{font-family:var(--fm)}
+.faixa{background:#C4160D;color:#fff;text-align:center;font:700 12px/1.35 var(--ft);letter-spacing:.09em;text-transform:uppercase;padding:8px 16px}
+.faixa span{opacity:.55;padding:0 9px;font-weight:400}
+header{background:radial-gradient(90% 90% at 0% 100%,rgba(232,11,11,.20),rgba(232,11,11,0) 62%),#0D0D0D;border-bottom:1px solid rgba(255,255,255,.10)}
+.tk{min-width:0;display:flex;align-items:stretch;background:linear-gradient(140deg,#171B21 0%,#111418 52%,#0D0D0D 100%);color:#fff;border:1px solid rgba(255,255,255,.12);border-top:2px solid #E80B0B;border-radius:16px;overflow:hidden;position:relative;box-shadow:0 10px 40px rgba(0,0,0,.35)}
+.tk .lg{padding:14px 26px;border-right:1px solid rgba(255,255,255,.14);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.tk .lg svg{display:block;width:150px;height:auto}
+.tk .inf{display:flex;gap:28px;align-items:center;padding:12px 26px;flex:1;flex-wrap:wrap}
+.tk .inf div{font:500 10px var(--fm);letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.56)}
+.tk .inf b{display:block;font:600 15px var(--fb);letter-spacing:-.01em;text-transform:none;color:#fff;margin-top:3px}
+.tk .bc{align-self:stretch;display:flex;align-items:center;padding:0 24px 0 20px;border-left:1px solid rgba(255,255,255,.14);font:900 46px/1 var(--logo);letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.26);background:linear-gradient(180deg,rgba(232,11,11,0),rgba(232,11,11,.14))}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.hd{display:flex;align-items:center;gap:16px;padding:22px 0}
+.hd .sp{flex:1}
+.ib{background:none;border:1px solid transparent;color:var(--tx2);width:36px;height:36px;border-radius:10px;cursor:pointer;display:grid;place-items:center}
+.ib:hover{border-color:var(--line2);color:var(--tx)}
+header .ib{color:rgba(255,255,255,.78)}header .ib:hover{border-color:rgba(255,255,255,.2);color:#fff}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:22px 0}
+.dates{display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 10px}
+.dates input{background:none;border:0;color:var(--tx);font:13px var(--fm);color-scheme:dark}
+:root[data-theme="light"] .dates input{color-scheme:light}
+.btn{border:0;border-radius:10px;padding:10px 16px;font:600 13px var(--fb);cursor:pointer}
+.btn.gold{background:var(--acao);color:#0D0D0D;font:700 12px var(--fm);letter-spacing:-.01em;text-transform:uppercase;padding:11px 18px}
+.btn.gold:hover{background:var(--acao-h)}
+.seg{display:flex;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:3px}
+.seg button{background:none;border:0;color:var(--tx2);padding:7px 12px;border-radius:7px;font:500 13px var(--fb);cursor:pointer}
+.seg button.on{background:var(--bg2);color:var(--tx);box-shadow:inset 0 0 0 1px var(--line2)}
+.btn.out{background:var(--card);border:1px solid var(--line2);color:var(--tx);display:flex;gap:8px;align-items:center}
+.upd{font:12px/1.5 var(--fm);color:var(--tx3);text-align:right}
+.upd b{display:block;font-weight:500;color:var(--gold)}
+.card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:16px;padding:22px;margin-bottom:22px}
+.ct{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.ct h2{margin:0;font:500 12.5px var(--fm);letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+.ct .bar-l{width:3px;height:22px;background:var(--mate);border-radius:2px}
+.ct .t2{font:500 28px/1.05 var(--ft);letter-spacing:-.04em;color:var(--tx)}
+.ct .t2 em{font-style:italic;font-weight:400;color:var(--dest)}
+.chip{font:500 10.5px var(--fm);letter-spacing:.08em;color:var(--tx2);border:1px solid var(--line2);border-radius:2px;padding:4px 9px 3px;text-transform:uppercase}
+.ct .r{margin-left:auto;font:12px var(--fm);color:var(--tx3)}
+.note{font-size:12px;color:var(--tx3);margin:-8px 0 14px}
+/* funil */
+.funnel{display:flex;align-items:stretch;gap:0}
+.st{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:2px;background:var(--bg2);border:1px solid var(--line2);border-left:3px solid var(--mate);border-radius:10px;padding:12px 12px}
+.st .l{font:500 10px var(--fm);letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+.st .v{font:600 clamp(18px,2.1vw,26px) var(--fm);letter-spacing:-.03em;margin:6px 0 4px;white-space:nowrap}
+.st .s{font-size:11px;color:var(--tx3)}
+.rate{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0 6px;min-width:0;text-align:center}
+.rate .p{font:600 11px var(--fm);padding:3px 8px;border-radius:12px}
+.rate .n{font:500 10px var(--fm);letter-spacing:.06em;text-transform:uppercase;color:var(--tx2)}
+.pill{display:inline-flex;gap:6px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:3px 9px;font:500 11px var(--fm);color:var(--tx)}
+.pill i{font-style:normal;font-family:var(--fm);font-size:9px;letter-spacing:.08em;color:var(--tx3)}
+.g{color:var(--good)}.b{color:var(--bad)}
+.gbg{background:var(--goodbg);color:var(--good)}.bbg{background:var(--badbg);color:var(--bad)}.nbg{background:var(--bg2);color:var(--tx2)}
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;border-top:1px solid var(--line);margin-top:18px;padding-top:18px}
+.kpi .v{font:600 22px var(--fm);letter-spacing:-.03em}
+.kpi .s{font-size:12px;color:var(--tx2)}.kpi .s em{font-style:normal;color:var(--tx3)}
+.proj{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
+.pb{background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:18px}
+.pb .v{font:600 30px var(--fm);letter-spacing:-.04em}
+.pb .s{color:var(--tx2);font-size:13px}.pb .s2{color:var(--tx3);font-size:12px;margin-top:6px}
+.prog{height:6px;background:var(--line);border-radius:4px;margin-top:12px;overflow:hidden}.prog div{height:100%;background:var(--grad)}
+.foot{margin-top:12px;font-size:12px;color:var(--tx3)}
+/* tabelas */
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{font:500 10px var(--fm);letter-spacing:.05em;text-transform:uppercase;color:var(--tx3);text-align:right;padding:8px 6px;border-bottom:1px solid var(--line2);white-space:normal;vertical-align:bottom;cursor:default}
+th.s{cursor:pointer}th.s:hover{color:var(--tx)}
+th:first-child,td:first-child{text-align:left}
+td{padding:9px 6px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap;font-family:var(--fm);font-size:12px;letter-spacing:-.02em}
+td:first-child{font-family:var(--fb);font-size:13px;letter-spacing:-.01em}
+tr.tot td{font-weight:700;border-top:1px solid var(--line2);border-bottom:0}
+tr.hj td{color:var(--tx2)}
+.cn{cursor:pointer;max-width:240px;overflow:hidden;text-overflow:ellipsis}
+.cn.full{white-space:normal;max-width:none;word-break:break-all}
+.grp th{border-bottom:0;padding-bottom:0;color:var(--gold);text-align:center}
+.sm{font-size:11px;color:var(--tx3)}
+.mn{position:sticky;top:0;z-index:20;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 0;margin:-8px 0 14px;background:var(--bg);border-bottom:1px solid var(--line)}.mn::-webkit-scrollbar{display:none}.mn a{flex:none;font:500 11px/1 var(--fm);letter-spacing:.08em;text-transform:uppercase;color:var(--tx3);text-decoration:none;padding:9px 12px;border:1px solid var(--line2);border-radius:999px;white-space:nowrap}.mn a:hover{color:var(--tx)}.mn a.on{color:#fff;background:var(--mate);border-color:var(--mate)}#app section{scroll-margin-top:64px}
+.cc a.im{display:block;position:relative;text-decoration:none}.cc .im .ig{position:absolute;left:10px;bottom:10px;display:inline-flex;align-items:center;gap:6px;padding:7px 11px;border-radius:999px;background:rgba(13,13,13,.82);color:#fff;font:600 11px/1 var(--fm);letter-spacing:.02em;opacity:.92}.cc a.im:hover .ig{background:var(--acao);color:#0D0D0D;opacity:1}
+.gp{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.gp .v{font-size:34px}.gp .s em{color:var(--tx3);font-style:normal}.ge{margin-top:16px;padding-top:16px;border-top:1px solid var(--line)}.gl{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}.gi{display:flex;align-items:center;gap:8px;background:var(--card2);border:1px solid var(--line2);border-radius:10px;padding:6px 6px 6px 12px}.gi span{font:600 11px var(--fm);letter-spacing:.06em;text-transform:uppercase;color:var(--tx3);white-space:nowrap}.gi input,#gpin{min-width:0;width:100%;background:transparent;border:0;color:var(--tx);font:600 16px var(--fm);outline:0;text-align:right}.gi:focus-within,#gpin:focus{border-color:var(--gold)}.gx{flex:none;width:26px;height:26px;border:0;border-radius:6px;background:transparent;color:var(--tx3);font-size:18px;line-height:1;cursor:pointer}.gx:hover{background:var(--line2);color:var(--tx)}.ga{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}#gpin{width:110px;text-align:left;background:var(--card2);border:1px solid var(--line2);border-radius:10px;padding:9px 12px;font-size:14px}.gm{font-size:13px;color:var(--tx2)}
+.vxg{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:14px}.vx .v{font-size:28px}.vx .gr{display:grid;grid-template-columns:1fr 1fr;gap:10px 16px;margin-top:14px}.vx .gr div{font-size:12px;color:var(--tx3)}.vx .gr b{display:block;font:600 18px var(--fm);letter-spacing:-.03em;color:var(--tx);margin-top:2px}.vx .gr b.g{color:var(--good)}.vx .gr b.b{color:var(--bad)}
+.pk{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:16px}
+.pk .pb .v{font-size:24px}
+.ml.sm{font-family:var(--fm);letter-spacing:.08em}
+/* mapa */
+.mapg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:22px;align-items:start}
+.mapb{position:relative;background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:14px}
+.mapa{display:block;width:100%;height:auto;max-height:560px}
+.mapa path{fill:var(--gold);stroke:var(--bg2);stroke-width:1;cursor:pointer}
+.mapa path.sd{fill:var(--line)}
+.mapa path.pc{fill:var(--line2);stroke:var(--tx3);stroke-dasharray:3 2}
+.mapa path:hover,.mapa path.on{stroke:var(--tx);stroke-width:1.6;stroke-dasharray:none}
+.mapa text{font:500 9px var(--fm);fill:var(--tx);text-anchor:middle;dominant-baseline:central;pointer-events:none;paint-order:stroke;stroke:var(--bg2);stroke-width:2.5px;stroke-linejoin:round}
+.mleg{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px;font:500 11px var(--fm);color:var(--tx2)}
+.mleg i{flex:0 0 120px;height:8px;border-radius:4px;background:linear-gradient(90deg,color-mix(in srgb,var(--gold) 14%,transparent),var(--gold))}
+.mleg em{font-style:normal;color:var(--tx3);margin-left:auto}
+.mtip{position:absolute;z-index:5;min-width:190px;pointer-events:none;background:var(--card);border:1px solid var(--line2);border-radius:10px;padding:10px 12px;box-shadow:0 10px 30px rgba(0,0,0,.35);font-size:12px;color:var(--tx2)}
+.mtip b{display:block;font:600 13px var(--fb);color:var(--tx);margin-bottom:6px}
+.mtip div{display:flex;justify-content:space-between;gap:14px}.mtip div span{font-family:var(--fm);color:var(--tx)}
+/* faixas */
+.fx{display:grid;gap:10px}
+.fr{display:grid;grid-template-columns:230px 1fr 190px;gap:14px;align-items:center}
+.fr .t{font-size:13px}.fr .q{font:12px var(--fm);letter-spacing:-.02em;color:var(--tx2);text-align:right}
+.fr .bb{height:22px;background:var(--bg2);border:1px solid var(--line);border-radius:5px;overflow:hidden}
+.fr .bb div{height:100%;background:var(--grad);border-radius:4px}
+.fr .bb div.lo{background:var(--tx3);opacity:.5}
+/* criativos */
+.cg{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.cc{background:var(--bg2);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.cc .im{aspect-ratio:1;background:var(--card2) center/cover no-repeat;position:relative}
+.cc .rk{position:absolute;top:8px;left:8px;background:rgba(0,0,0,.7);color:#fff;font:700 11px var(--fm);padding:2px 7px;border-radius:10px}
+.cc .bd{padding:10px 12px;display:flex;flex-direction:column;gap:6px}
+.cc .nm{font:500 10.5px var(--fm);color:var(--tx2);word-break:break-all}
+.cc .mv{font:600 19px var(--fm);letter-spacing:-.03em}
+.cc .ml{font-size:10px;letter-spacing:.05em;text-transform:uppercase;color:var(--tx3)}
+.cc .gr{display:grid;grid-template-columns:1fr 1fr;gap:4px 8px;font-size:11px;color:var(--tx3)}
+.cc .gr b{display:block;font:600 12px var(--fm);color:var(--tx)}
+.cc .nm .lt{display:block;margin-top:3px;color:var(--tx3);font-size:9.5px;letter-spacing:.02em;word-break:normal}
+.dsm{color:var(--tx3);font:500 11px var(--fm);letter-spacing:.04em;margin-left:4px}
+.pb.dq{background:linear-gradient(135deg,rgba(232,11,11,.22),rgba(113,9,18,.18));border-color:var(--mate)}
+tr.sub{background:rgba(128,128,128,.09)}tr.sub td{font-weight:700}tr.fim td{border-top:1px solid var(--mate)}
+/* páginas */
+.pb .pt{font:600 14px var(--fb);color:var(--tx);margin-top:6px}.pb .pt+.s2{margin-top:3px}
+.pgs{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.pgc{background:var(--bg2);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.pgc .im{display:block;aspect-ratio:600/1060;background:var(--card2) top center/cover no-repeat;position:relative;text-decoration:none}
+.pgc .im.vz{aspect-ratio:auto;min-height:150px;display:flex;align-items:center;justify-content:center;text-align:center;padding:44px 18px 22px;border-bottom:1px solid var(--line)}
+.pgc .im.vz em{font:normal 12px/1.5 var(--fb);color:var(--tx3)}
+.pgc .tg{position:absolute;top:10px;left:10px;background:rgba(0,0,0,.74);color:#fff;font:600 10px var(--fm);letter-spacing:.1em;text-transform:uppercase;padding:3px 8px;border-radius:4px}
+.pgc .rk{position:absolute;top:10px;right:10px;background:var(--gold);color:#0D0D0D;font:700 11px var(--fm);padding:3px 8px;border-radius:6px}
+.pgc .bd{padding:14px 16px 16px;display:flex;flex-direction:column;gap:14px}
+.pgc .nm{display:block;font:600 13px/1.35 var(--fb);color:var(--tx);word-break:break-all;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line2)}
+.pgc .lb{font:500 11px var(--fm);color:var(--tx3);margin-top:4px}
+.pgc .gr{display:grid;grid-template-columns:repeat(3,1fr);gap:14px 10px}.pgc .gr div{display:flex;flex-direction:column;justify-content:flex-end}
+.pgc .gr span{display:block;font:500 9.5px/1.3 var(--fm);letter-spacing:.08em;text-transform:uppercase;color:var(--tx3);margin-bottom:4px}
+.pgc .gr b{font:600 15px var(--fm);letter-spacing:-.02em;color:var(--tx)}.pgc .gr b.g{color:var(--good)}.pgc .gr b.b{color:var(--bad)}
+@media (max-width:1100px){.pgs{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:800px){.pgs{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.pgs{grid-template-columns:1fr}}
+.sub-h{font:500 12px var(--fm);letter-spacing:.08em;text-transform:uppercase;margin:18px 0 10px}.sub-h.n{color:var(--tx3)}.crf{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}.crt summary{cursor:pointer;list-style:none}.crt summary::-webkit-details-marker{display:none}.crt summary:hover{color:var(--tx)}
+
+@media (max-width:1120px){
+  .funnel{flex-direction:column}
+  .st{flex:none;display:grid;grid-template-columns:1fr auto;align-items:center;justify-items:start;text-align:left;gap:2px 10px}
+  .st .pill{justify-self:end}
+  .st .l{grid-column:1/-1}.st .v{margin:2px 0;font-size:24px}
+  .rate{flex-direction:row;flex-wrap:wrap;justify-content:center;padding:8px 0}
+  .tw table,.tw thead,.tw tbody,.tw tr,.tw td{display:block;width:100%}
+  .tw thead{display:none}
+  .tw tr{display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;padding:12px 0;border-bottom:1px solid var(--line2)}
+  .tw td{border:0;padding:0;text-align:left;white-space:normal;font-size:13px}
+  .tw td:first-child{grid-column:1/-1;font-weight:600;font-size:14px}
+  .tw td:not(:first-child)::before{content:attr(data-l);display:block;font:500 9.5px var(--fm);letter-spacing:.08em;text-transform:uppercase;color:var(--tx3)}
+  .tw td:empty{display:none}
+  .cn{max-width:none;white-space:normal;word-break:break-all}
+  tr.tot td{border:0}
+}
+@media (max-width:1000px){.cg{grid-template-columns:repeat(3,1fr)}.kpis{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:900px){.mapg,.gp{grid-template-columns:1fr}}
+@media (max-width:700px){.vxg,.gp{grid-template-columns:1fr}.tk .bc{display:none}.tk .inf{gap:10px 14px;padding:12px 14px;min-width:0}.tk .inf b{font-size:13px}.hd{gap:8px}.tk .lg{padding:12px 14px}.tk .lg svg{width:104px}.faixa{font-size:10.5px}.wrap{padding:0 16px}.proj,.pk{grid-template-columns:1fr}.cg{grid-template-columns:repeat(2,1fr)}.kpis{grid-template-columns:1fr 1fr}.fr{grid-template-columns:1fr;gap:4px}.fr .q{text-align:left}.card{padding:16px}.ct .t2{font-size:24px}}
+.err{padding:40px;text-align:center;color:var(--tx2)}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="rt-logo" viewBox="0 0 518 265"><path d="M25.328 108.8H35.888V176H25.328V108.8ZM4.208 108.8H57.008V118.016H4.208V108.8Z" fill="white"/><path d="M74.744 142.304H87.512V151.52H74.744V142.304ZM87.512 142.304C91.352 142.304 94.616 141.952 97.304 141.248C100.056 140.544 102.136 139.328 103.544 137.6C105.016 135.808 105.752 133.312 105.752 130.112C105.752 126.912 105.016 124.448 103.544 122.72C102.136 120.928 100.056 119.712 97.304 119.072C94.616 118.368 91.352 118.016 87.512 118.016V108.8C93.464 108.8 98.616 109.472 102.968 110.816C107.384 112.16 110.776 114.368 113.144 117.44C115.576 120.512 116.792 124.736 116.792 130.112C116.792 135.36 115.576 139.552 113.144 142.688C110.776 145.824 107.384 148.096 102.968 149.504C98.616 150.848 93.464 151.52 87.512 151.52V142.304ZM74.744 108.8H87.512V118.016H74.744V108.8ZM90.68 144.992H101.144L116.216 176H104.312L90.68 144.992ZM74.744 115.136V176H64.28V115.136H74.744Z" fill="white"/><path d="M126.155 108.8H136.619V176H126.155V108.8Z" fill="white"/><path d="M157.619 176V166.784H171.059C174.259 166.784 177.011 166.496 179.315 165.92C181.619 165.344 183.379 164.352 184.595 162.944C185.875 161.472 186.515 159.392 186.515 156.704C186.515 154.208 185.907 152.224 184.691 150.752C183.475 149.28 181.715 148.256 179.411 147.68C177.107 147.04 174.387 146.72 171.251 146.72H157.619V137.504H167.795C170.995 137.504 173.715 137.248 175.955 136.736C178.259 136.16 179.987 135.168 181.139 133.76C182.355 132.352 182.963 130.368 182.963 127.808C182.963 125.248 182.387 123.264 181.235 121.856C180.147 120.448 178.451 119.456 176.147 118.88C173.843 118.304 170.995 118.016 167.603 118.016H152.435V108.8H167.603C172.467 108.8 176.883 109.376 180.851 110.528C184.883 111.616 188.083 113.568 190.451 116.384C192.819 119.136 194.003 123.008 194.003 128C194.003 130.24 193.459 132.48 192.371 134.72C191.347 136.96 189.811 138.848 187.763 140.384C185.715 141.92 183.091 142.752 179.891 142.88V140.48C183.027 140.544 185.907 141.248 188.531 142.592C191.219 143.936 193.363 145.824 194.963 148.256C196.627 150.624 197.459 153.44 197.459 156.704C197.459 161.696 196.275 165.6 193.907 168.416C191.539 171.232 188.339 173.216 184.307 174.368C180.339 175.456 175.923 176 171.059 176H157.619ZM147.155 169.664V108.8H157.619V169.664H147.155Z" fill="white"/><path d="M257.596 147.2C257.596 153.536 256.732 158.976 255.004 163.52C253.276 168 250.46 171.456 246.555 173.888C242.715 176.32 237.628 177.536 231.292 177.536C224.956 177.536 219.836 176.32 215.932 173.888C212.092 171.456 209.307 168 207.579 163.52C205.852 158.976 204.988 153.536 204.988 147.2H215.452C215.452 151.552 215.9 155.264 216.796 158.336C217.756 161.408 219.387 163.776 221.691 165.44C223.995 167.04 227.196 167.84 231.292 167.84C235.388 167.84 238.588 167.04 240.892 165.44C243.196 163.776 244.796 161.408 245.691 158.336C246.651 155.264 247.132 151.552 247.132 147.2H257.596ZM204.988 108.8H215.452V147.2H204.988V108.8ZM247.132 108.8H257.596V147.2H247.132V108.8Z" fill="white"/><path d="M285.766 108.8H296.326V176H285.766V108.8ZM264.646 108.8H317.445V118.016H264.646V108.8Z" fill="white"/><path d="M335.748 108.8H345.732L324.996 176H314.052L335.748 108.8ZM350.052 108.8L372.228 176H361.284L339.972 108.8H350.052ZM324.516 151.232H360.708V160.448H324.516V151.232ZM356.676 89.12L347.268 102.08H339.012L344.292 89.12H356.676Z" fill="white"/><path d="M390.213 142.304H402.981V151.52H390.213V142.304ZM402.981 142.304C406.821 142.304 410.085 141.952 412.773 141.248C415.525 140.544 417.605 139.328 419.013 137.6C420.485 135.808 421.221 133.312 421.221 130.112C421.221 126.912 420.485 124.448 419.013 122.72C417.605 120.928 415.525 119.712 412.773 119.072C410.085 118.368 406.821 118.016 402.981 118.016V108.8C408.933 108.8 414.085 109.472 418.437 110.816C422.853 112.16 426.245 114.368 428.613 117.44C431.045 120.512 432.261 124.736 432.261 130.112C432.261 135.36 431.045 139.552 428.613 142.688C426.245 145.824 422.853 148.096 418.437 149.504C414.085 150.848 408.933 151.52 402.981 151.52V142.304ZM390.213 108.8H402.981V118.016H390.213V108.8ZM406.149 144.992H416.613L431.685 176H419.781L406.149 144.992ZM390.213 115.136V176H379.749V115.136H390.213Z" fill="white"/><path d="M441.72 108.8H452.28V156.32H441.72V108.8ZM441.24 164.192H452.76V176H441.24V164.192Z" fill="#E80B0B"/><path d="M480.873 108.8H490.857L470.121 176H459.177L480.873 108.8ZM495.177 108.8L517.353 176H506.409L485.097 108.8H495.177ZM469.641 151.232H505.833V160.448H469.641V151.232Z" fill="white"/><path d="M17.4744 45.9603H32.4567V56.7746H17.4744V45.9603ZM32.4567 45.9603C36.9626 45.9603 40.7927 45.5473 43.9468 44.7212C47.1761 43.8951 49.6168 42.4682 51.269 40.4405C52.9963 38.3378 53.8599 35.4089 53.8599 31.6539C53.8599 27.899 52.9963 25.0077 51.269 22.98C49.6168 20.8772 47.1761 19.4503 43.9468 18.6993C40.7927 17.8733 36.9626 17.4602 32.4567 17.4602V6.64594C39.4409 6.64594 45.4863 7.43448 50.5931 9.01156C55.7749 10.5886 59.7552 13.1796 62.5338 16.7843C65.3876 20.3891 66.8145 25.3456 66.8145 31.6539C66.8145 37.8121 65.3876 42.7311 62.5338 46.4109C59.7552 50.0908 55.7749 52.7568 50.5931 54.409C45.4863 55.986 39.4409 56.7746 32.4567 56.7746V45.9603ZM17.4744 6.64594H32.4567V17.4602H17.4744V6.64594ZM36.1741 49.1145H48.4528L66.1386 85.5H52.1702L36.1741 49.1145ZM17.4744 14.0808V85.5H5.19568V14.0808H17.4744Z" fill="white"/><path d="M77.8013 77.9525V6.64594H90.08V77.9525H77.8013ZM90.08 85.5V74.5731H132.436V85.5H90.08ZM87.2637 51.2548V40.4405H127.479V51.2548H87.2637ZM88.9535 17.5729V6.64594H131.985V17.5729H88.9535Z" fill="white"/><path d="M155.095 42.6935H192.044V53.5078H155.095V42.6935ZM155.095 6.64594H196.55V17.5729H155.095V6.64594ZM155.095 14.1934V85.5H142.816V14.1934H155.095Z" fill="white"/><path d="M240.694 87.3024C232.358 87.3024 225.261 85.4624 219.403 81.7826C213.621 78.0276 209.227 73.0335 206.223 66.8003C203.219 60.5671 201.717 53.6204 201.717 45.9603C201.717 40.3279 202.544 35.0334 204.196 30.0769C205.923 25.0452 208.439 20.6519 211.743 16.897C215.048 13.142 219.103 10.2131 223.909 8.11037C228.791 5.9325 234.386 4.84356 240.694 4.84356C246.927 4.84356 252.447 5.9325 257.253 8.11037C262.135 10.2131 266.228 13.142 269.532 16.897C272.836 20.6519 275.315 25.0452 276.967 30.0769C278.694 35.0334 279.558 40.3279 279.558 45.9603C279.558 53.6204 278.056 60.5671 275.052 66.8003C272.048 73.0335 267.654 78.0276 261.872 81.7826C256.089 85.4624 249.03 87.3024 240.694 87.3024ZM240.581 75.8122C246.514 75.8122 251.395 74.4229 255.226 71.6442C259.056 68.8656 261.909 65.2232 263.787 60.7173C265.664 56.1362 266.603 51.2173 266.603 45.9603C266.603 40.7785 265.664 35.9346 263.787 31.4286C261.909 26.9227 259.056 23.2804 255.226 20.5017C251.395 17.7231 246.514 16.3337 240.581 16.3337C234.723 16.3337 229.842 17.7231 225.937 20.5017C222.107 23.2804 219.253 26.9227 217.376 31.4286C215.498 35.9346 214.559 40.7785 214.559 45.9603C214.559 51.2173 215.498 56.1362 217.376 60.7173C219.253 65.2232 222.107 68.8656 225.937 71.6442C229.842 74.4229 234.723 75.8122 240.581 75.8122Z" fill="white"/><path d="M301.406 45.9603H316.388V56.7746H301.406V45.9603ZM316.388 45.9603C320.894 45.9603 324.724 45.5473 327.879 44.7212C331.108 43.8951 333.549 42.4682 335.201 40.4405C336.928 38.3378 337.792 35.4089 337.792 31.6539C337.792 27.899 336.928 25.0077 335.201 22.98C333.549 20.8772 331.108 19.4503 327.879 18.6993C324.724 17.8733 320.894 17.4602 316.388 17.4602V6.64594C323.373 6.64594 329.418 7.43448 334.525 9.01156C339.707 10.5886 343.687 13.1796 346.466 16.7843C349.319 20.3891 350.746 25.3456 350.746 31.6539C350.746 37.8121 349.319 42.7311 346.466 46.4109C343.687 50.0908 339.707 52.7568 334.525 54.409C329.418 55.986 323.373 56.7746 316.388 56.7746V45.9603ZM301.406 6.64594H316.388V17.4602H301.406V6.64594ZM320.106 49.1145H332.385L350.07 85.5H336.102L320.106 49.1145ZM301.406 14.0808V85.5H289.127V14.0808H301.406Z" fill="white"/><path d="M391.81 85.5L368.492 6.64594H381.221L403.526 85.5H391.81ZM409.158 85.5H397.33L419.747 6.64594H432.364L409.158 85.5ZM361.733 6.64594H373.449V85.5H361.733V6.64594ZM427.407 6.64594H439.235V85.5H427.407V6.64594Z" fill="white"/><path d="M473.464 6.64594H485.179L460.847 85.5H448.005L473.464 6.64594ZM490.248 6.64594L516.27 85.5H503.428L478.42 6.64594H490.248ZM460.284 56.4366H502.752V67.2509H460.284V56.4366Z" fill="white"/><path d="M0 0H15V12H0V0Z" fill="#E80B0B"/><path d="M1 205.5H518V264.5H1V205.5Z" fill="#E80B0B"/><path d="M21.2176 249.5V220.994H30.5901C32.001 220.994 33.2967 221.109 34.4773 221.339C35.6578 221.57 36.7088 221.915 37.6302 222.376C38.5516 222.837 39.3147 223.398 39.9194 224.06C40.5528 224.723 41.0423 225.5 41.3879 226.393C41.7334 227.257 41.9061 228.221 41.9061 229.287C41.9061 230.294 41.7478 231.216 41.431 232.051C41.1143 232.886 40.668 233.62 40.0921 234.254C39.5162 234.887 38.782 235.405 37.8894 235.808C37.0256 236.212 36.0178 236.485 34.866 236.629V237.104C35.7586 237.248 36.5648 237.507 37.2847 237.882C38.0333 238.256 38.6956 238.846 39.2715 239.652C39.8474 240.459 40.3369 241.553 40.74 242.935L42.5972 249.5H39.1851L37.6734 243.496C37.3855 242.345 36.9104 241.394 36.2481 240.646C35.5859 239.897 34.7652 239.336 33.7862 238.961C32.8072 238.587 31.6843 238.4 30.4173 238.4H24.4138V249.5H21.2176ZM24.4138 235.636H30.3309C33.0952 235.636 35.1683 235.146 36.5505 234.167C37.9326 233.188 38.6236 231.705 38.6236 229.718C38.6236 227.703 37.947 226.22 36.5936 225.27C35.2403 224.291 33.1671 223.801 30.3741 223.801H24.4138V235.636Z" fill="white"/><path d="M48.8869 249.5V220.994H52.083V249.5H48.8869ZM50.1826 249.5V246.649H68.2365V249.5H50.1826ZM50.1826 236.284V233.519H66.2065V236.284H50.1826ZM50.1826 223.844V220.994H68.2365V223.844H50.1826Z" fill="white"/><path d="M85.218 250.018C83.692 250.018 82.3098 249.86 81.0717 249.543C79.8623 249.226 78.7826 248.751 77.8324 248.118C76.9109 247.484 76.1335 246.721 75.5 245.829C74.8666 244.907 74.3771 243.856 74.0315 242.676C73.7148 241.495 73.5564 240.2 73.5564 238.789V220.994H76.7958V238.659C76.7958 240.473 77.1125 242.014 77.746 243.28C78.3794 244.519 79.3153 245.454 80.5534 246.088C81.8203 246.721 83.3608 247.038 85.1749 247.038C87.0465 247.038 88.6013 246.721 89.8395 246.088C91.0776 245.454 92.0134 244.519 92.6469 243.28C93.2804 242.014 93.5971 240.473 93.5971 238.659V220.994H96.8364V238.789C96.8364 242.388 95.8287 245.167 93.8131 247.124C91.8263 249.054 88.9613 250.018 85.218 250.018Z" fill="white"/><path d="M104.394 249.5V220.994H108.757L124.435 245.31H124.737L124.521 220.994H127.631V249.5H123.657L107.634 224.795H107.288L107.547 249.5H104.394Z" fill="white"/><path d="M135.396 249.5V220.994H138.678V249.5H135.396Z" fill="white"/><path d="M143.985 249.5L154.134 220.994H158.799L168.906 249.5H165.494L156.726 223.758H156.251L147.483 249.5H143.985ZM148.52 242.849V240.214H164.76V242.849H148.52ZM159.922 217.15C159.346 217.15 158.756 217.035 158.151 216.804C157.547 216.574 156.942 216.315 156.337 216.027C155.733 215.739 155.171 215.48 154.653 215.249C154.163 215.019 153.76 214.904 153.443 214.904C153.098 214.904 152.824 215.062 152.623 215.379C152.45 215.667 152.378 216.156 152.407 216.848H150.55C150.377 215.926 150.348 215.149 150.463 214.515C150.607 213.853 150.881 213.335 151.284 212.96C151.687 212.586 152.205 212.399 152.839 212.399C153.357 212.399 153.933 212.514 154.566 212.744C155.2 212.975 155.819 213.234 156.424 213.522C157.057 213.81 157.633 214.069 158.151 214.299C158.67 214.53 159.087 214.645 159.404 214.645C159.807 214.645 160.109 214.458 160.311 214.083C160.512 213.68 160.584 213.205 160.527 212.658H162.384C162.586 213.493 162.614 214.256 162.47 214.947C162.326 215.609 162.038 216.142 161.607 216.545C161.203 216.948 160.642 217.15 159.922 217.15Z" fill="white"/><path d="M184.591 250.018C182.518 250.018 180.704 249.673 179.149 248.982C177.623 248.262 176.327 247.254 175.262 245.958C174.225 244.663 173.448 243.122 172.93 241.337C172.411 239.552 172.152 237.55 172.152 235.333C172.152 232.051 172.685 229.315 173.75 227.127C174.816 224.91 176.284 223.254 178.156 222.16C180.027 221.037 182.173 220.476 184.591 220.476C186.492 220.476 188.205 220.807 189.731 221.469C191.257 222.131 192.553 223.11 193.618 224.406C194.712 225.702 195.547 227.285 196.123 229.157C196.728 231 197.03 233.102 197.03 235.463C197.03 237.622 196.771 239.595 196.253 241.38C195.735 243.165 194.943 244.706 193.877 246.002C192.841 247.297 191.545 248.291 189.99 248.982C188.464 249.673 186.664 250.018 184.591 250.018ZM184.548 247.168C186.535 247.168 188.205 246.707 189.558 245.786C190.912 244.835 191.948 243.496 192.668 241.769C193.388 240.041 193.748 237.939 193.748 235.463C193.748 232.929 193.373 230.769 192.625 228.984C191.905 227.17 190.854 225.788 189.472 224.838C188.119 223.859 186.477 223.369 184.548 223.369C182.676 223.369 181.05 223.844 179.668 224.795C178.314 225.716 177.263 227.069 176.515 228.855C175.795 230.64 175.435 232.828 175.435 235.42C175.435 237.32 175.636 239.005 176.039 240.473C176.443 241.913 177.033 243.137 177.81 244.144C178.588 245.123 179.538 245.872 180.661 246.39C181.813 246.909 183.108 247.168 184.548 247.168Z" fill="white"/><path d="M215.071 249.5V220.994H218.268V249.5H215.071ZM216.367 249.5V246.649H234.421V249.5H216.367ZM216.367 236.284V233.519H232.391V236.284H216.367ZM216.367 223.844V220.994H234.421V223.844H216.367Z" fill="white"/><path d="M239.999 249.5V220.994H245.096L255.03 246.304H255.246L265.223 220.994H270.146V249.5H267.037L267.296 224.233H266.993L256.8 249.5H253.345L243.195 224.19H242.936L243.109 249.5H239.999Z" fill="white"/><path d="M277.918 249.5V220.994H281.114V249.5H277.918ZM279.214 249.5V246.649H297.267V249.5H279.214ZM279.214 236.284V233.519H295.237V236.284H279.214ZM279.214 223.844V220.994H297.267V223.844H279.214Z" fill="white"/><path d="M302.845 249.5V220.994H312.218C313.629 220.994 314.925 221.109 316.105 221.339C317.286 221.57 318.337 221.915 319.258 222.376C320.18 222.837 320.943 223.398 321.547 224.06C322.181 224.723 322.67 225.5 323.016 226.393C323.361 227.257 323.534 228.221 323.534 229.287C323.534 230.294 323.376 231.216 323.059 232.051C322.742 232.886 322.296 233.62 321.72 234.254C321.144 234.887 320.41 235.405 319.517 235.808C318.653 236.212 317.646 236.485 316.494 236.629V237.104C317.386 237.248 318.193 237.507 318.913 237.882C319.661 238.256 320.323 238.846 320.899 239.652C321.475 240.459 321.965 241.553 322.368 242.935L324.225 249.5H320.813L319.301 243.496C319.013 242.345 318.538 241.394 317.876 240.646C317.214 239.897 316.393 239.336 315.414 238.961C314.435 238.587 313.312 238.4 312.045 238.4H306.042V249.5H302.845ZM306.042 235.636H311.959C314.723 235.636 316.796 235.146 318.178 234.167C319.56 233.188 320.251 231.705 320.251 229.718C320.251 227.703 319.575 226.22 318.221 225.27C316.868 224.291 314.795 223.801 312.002 223.801H306.042V235.636Z" fill="white"/><path d="M341.529 250.018C339.196 250.018 337.123 249.486 335.309 248.42C333.495 247.326 332.07 245.699 331.033 243.54C330.025 241.38 329.521 238.645 329.521 235.333C329.521 233.03 329.795 230.971 330.342 229.157C330.889 227.314 331.695 225.745 332.761 224.449C333.855 223.153 335.179 222.174 336.734 221.512C338.318 220.821 340.146 220.476 342.22 220.476C343.746 220.476 345.128 220.677 346.366 221.08C347.604 221.455 348.684 222.016 349.605 222.765C350.555 223.513 351.318 224.449 351.894 225.572C352.47 226.666 352.845 227.919 353.017 229.33L349.908 230.194C349.792 228.495 349.346 227.156 348.569 226.177C347.791 225.169 346.841 224.449 345.718 224.017C344.595 223.585 343.415 223.369 342.176 223.369C340.362 223.369 338.75 223.773 337.339 224.579C335.957 225.385 334.863 226.666 334.056 228.423C333.25 230.15 332.847 232.44 332.847 235.29C332.847 237.507 333.092 239.379 333.581 240.905C334.1 242.402 334.762 243.612 335.568 244.533C336.403 245.426 337.368 246.074 338.462 246.477C339.556 246.851 340.679 247.038 341.831 247.038C343.443 247.038 344.825 246.736 345.977 246.131C347.129 245.498 348.065 244.547 348.785 243.28C349.504 242.014 349.965 240.415 350.167 238.486H343.299V235.765H353.363V249.5H350.469L351.549 241.553H350.944C350.599 243.482 350.023 245.08 349.216 246.347C348.439 247.585 347.402 248.507 346.107 249.111C344.84 249.716 343.314 250.018 341.529 250.018Z" fill="white"/><path d="M360.335 249.5V220.994H363.531V249.5H360.335ZM361.631 249.5V246.649H379.685V249.5H361.631ZM361.631 236.284V233.519H377.655V236.284H361.631ZM361.631 223.844V220.994H379.685V223.844H361.631Z" fill="white"/><path d="M385.263 249.5V220.994H389.625L405.303 245.31H405.606L405.39 220.994H408.5V249.5H404.526L388.502 224.795H388.157L388.416 249.5H385.263Z" fill="white"/><path d="M428.012 250.018C425.997 250.018 424.197 249.702 422.613 249.068C421.03 248.435 419.691 247.499 418.597 246.261C417.502 245.023 416.667 243.511 416.092 241.726C415.544 239.912 415.271 237.882 415.271 235.636C415.271 233.303 415.559 231.216 416.135 229.373C416.711 227.501 417.546 225.903 418.64 224.579C419.734 223.254 421.059 222.246 422.613 221.555C424.168 220.836 425.896 220.476 427.796 220.476C429.294 220.476 430.661 220.692 431.899 221.123C433.138 221.527 434.217 222.131 435.139 222.937C436.06 223.715 436.766 224.665 437.255 225.788C437.773 226.911 438.047 228.164 438.076 229.546L434.966 230.28C435.024 228.725 434.721 227.444 434.059 226.436C433.397 225.428 432.504 224.665 431.381 224.147C430.287 223.629 429.078 223.369 427.753 223.369C426.544 223.369 425.378 223.614 424.255 224.104C423.132 224.593 422.138 225.327 421.274 226.306C420.439 227.285 419.777 228.538 419.288 230.064C418.798 231.59 418.553 233.419 418.553 235.549C418.553 238.256 418.942 240.459 419.72 242.158C420.497 243.828 421.606 245.066 423.045 245.872C424.514 246.649 426.213 247.038 428.142 247.038C429.985 247.038 431.468 246.707 432.591 246.045C433.713 245.382 434.548 244.447 435.096 243.237C435.671 242.028 436.003 240.588 436.089 238.918L439.026 239.48C438.997 240.919 438.767 242.287 438.335 243.583C437.903 244.85 437.241 245.973 436.348 246.952C435.484 247.902 434.361 248.651 432.979 249.198C431.597 249.745 429.941 250.018 428.012 250.018Z" fill="white"/><path d="M444.819 249.5V220.994H448.102V249.5H444.819Z" fill="white"/><path d="M453.408 249.5L463.558 220.994H468.223L478.33 249.5H474.917L466.15 223.758H465.675L456.907 249.5H453.408ZM457.943 242.849V240.214H474.183V242.849H457.943Z" fill="white"/><path d="M483.666 249.5V220.994H486.862V249.5H483.666ZM484.962 249.5V246.606H500.64V249.5H484.962Z" fill="white"/></symbol></svg>
+<div class="faixa">Painel de captação<span>|</span>Reunião emergencial<span>|</span>Reunião fechada e gratuita · 19 de janeiro, às 19h</div>
+<header><div class="wrap hd">
+  <div class="tk" style="flex:1">
+    <div class="lg"><svg viewBox="0 0 518 265" role="img" aria-label="Reforma Tributária · Reunião emergencial"><use href="#rt-logo"/></svg></div>
+    <div class="inf"><div>Painel<b id="tt">Metas de performance</b></div><div>Captação<b id="cap">—</b></div><div>Reunião<b>Ter 19 Jan · 19h</b></div><div>Onde<b>Online</b></div><div>Atualizado<b id="st">—</b></div></div>
+    <div class="bc" aria-hidden="true">2027</div>
+  </div>
+  <button class="ib" id="th" title="Tema claro/escuro" aria-label="Tema"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+</div></header>
+<main class="wrap">
+  <div class="bar">
+    <div class="dates"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--gold)"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+      <input type="date" id="d0"> <span style="color:var(--tx3)">→</span> <input type="date" id="d1"></div>
+    <button class="btn gold" id="ap">Aplicar</button>
+    <div class="seg" id="qk"><button data-q="tudo">Tudo</button><button data-q="ontem">Ontem</button><button data-q="hoje">Hoje</button><button data-q="7">7D</button></div>
+    <div style="flex:1"></div>
+    <span class="upd" id="up"></span>
+    <button class="btn out" id="rf"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg>Atualizar dados</button>
+  </div>
+  <nav class="mn" id="mn" aria-label="Seções"></nav>
+  <div id="app"><div class="err">Carregando…</div></div>
+</main>
+<script>
+const $=s=>document.querySelector(s);
+const nf=(n,d=0)=>isFinite(n)?n.toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d}):'—';
+const R=n=>isFinite(n)&&n!==null?'R$ '+nf(n):'—';
+const P=(n,d=2)=>isFinite(n)?nf(n,d)+'%':'—';
+const dv=(a,b)=>b?a/b:NaN;
+const ddmm=s=>s.slice(8,10)+'/'+s.slice(5,7);
+const ddmes=s=>s.slice(8,10)+'/'+['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'][+s.slice(5,7)-1];
+const addD=(s,n)=>{const d=new Date(s+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)};
+const ndias=(a,b)=>Math.round((new Date(b+'T12:00:00Z')-new Date(a+'T12:00:00Z'))/864e5)+1;
+let D,M,HOJE,F={a:null,b:null},CRI='VD',CRM='cpq',GR=null,GED=false,GAPI=false,BR=null,MAPA='tq',MAPA_E=[];
+// tema
+try{const t=localStorage.getItem('rt-tema');if(t)document.documentElement.dataset.theme=t}catch(e){}
+$('#th').onclick=()=>{const r=document.documentElement;r.dataset.theme=r.dataset.theme==='light'?'dark':'light';try{localStorage.setItem('rt-tema',r.dataset.theme)}catch(e){}};
+// cor pela meta: up=true quando maior é melhor
+const cls=(v,m,up)=>!isFinite(v)||!m?'':((up?v>=m:v<=m)?'g':'b');
+const bgc=(v,m,up)=>!isFinite(v)||!m?'nbg':((up?v>=m:v<=m)?'gbg':'bbg');
+
+// horários do GitHub Actions (Brasília): 6h47, 9h47, 12h47, 15h47, 18h47 e 21h47
+function proxima(){const b=new Date(Date.now()-3*3600e3),m=b.getUTCHours()*60+b.getUTCMinutes();
+  const S=[6,9,12,15,18,21].map(h=>h*60+47),n=S.find(x=>x>m);
+  const f=x=>String(Math.floor(x/60)).padStart(2,'0')+'h'+String(x%60).padStart(2,'0');
+  return n!==undefined?'às '+f(n):'amanhã às '+f(S[0])}
+async function carrega(nc){
+  const r=await fetch('data.json'+(nc?'?nc='+Date.now():''),{cache:nc?'no-store':'default'});
+  D=await r.json();M=D.cfg.metas;HOJE=D.coleta.slice(0,10);
+  // a contagem dos grupos só é editável onde existe a api/grupos (publicação na Vercel)
+  try{const rg=await fetch('/api/grupos',{cache:'no-store'});if(rg.ok){const g=await rg.json();GAPI=!!g.editavel;if(g&&Array.isArray(g.membros)&&g.membros.length)GR=g}}catch(e){}
+  if(!D.nomes.some(n=>/\[(VD|VID|VIDEO)\]/i.test(n)))CRI='IMG';
+  if(!BR){try{const rb=await fetch('brasil.json');if(rb.ok)BR=await rb.json()}catch(e){}}
+  $('#cap').textContent=ddmm(D.cfg.inicio)+' → '+ddmm(D.cfg.fim);
+  $('#st').textContent=ddmm(HOJE)+' · '+D.hora;
+  $('#up').innerHTML='Atualizado '+ddmm(HOJE)+' às '+D.hora+(D.cfg.agendado?'<b>Próxima atualização '+proxima()+'</b>':'');
+  document.title=D.cfg.nome+' — Metas de Performance';
+  if(!F.a){F.a=D.cfg.inicio;F.b=D.cfg.fim}
+  $('#d0').value=F.a;$('#d1').value=F.b;$('#d0').min=$('#d1').min=D.cfg.inicio;$('#d0').max=$('#d1').max=D.cfg.fim;
+  desenha();
+}
+// rótulos dos grupos de WhatsApp: numera só quando há mais de um do mesmo tipo
+// ids padrão dos grupos pela posição dentro do tipo (q1, q2, d1…), para contagens salvas antes de existir id
+function gids(ts){const k={q:0,d:0};return ts.map(t=>{const x=t==='d'?'d':'q';return x+(++k[x])})}
+function grotulos(ts){const tot={q:0,d:0},k={q:0,d:0};ts.forEach(t=>tot[t]++);return ts.map(t=>{k[t]++;return(t==='q'?'Qualificados':'Desqualificados')+(tot[t]>1?' '+k[t]:'')})}
+function agg(rows){const o={sp:0,im:0,cl:0,lpv:0};for(const r of rows){o.sp+=r[5];o.im+=r[6];o.cl+=r[7];o.lpv+=r[8]}return o}
+function ldsum(ls){return{n:ls.length,q:ls.reduce((s,l)=>s+l[5],0)}}
+const by=(arr,kf)=>{const m=new Map();for(const x of arr){const k=kf(x);if(!m.has(k))m.set(k,[]);m.get(k).push(x)}return m};
+
+function desenha(){
+  const a=F.a,b=F.b;
+  const md=D.md.filter(r=>r[0]>=a&&r[0]<=b), ld=D.leads.filter(l=>l[0]>=a&&l[0]<=b);
+  const T=agg(md),L=ldsum(ld);
+  document.querySelectorAll('#qk button').forEach(x=>x.classList.toggle('on',x.dataset.q===quick()));
+  // dias do período (hoje entra pela fração do dia)
+  const fimP=b<HOJE?b:HOJE;
+  const dc=fimP<a?0:ndias(a,fimP)-(fimP===HOJE?1-D.frac:0);
+  const totD=ndias(D.cfg.inicio,D.cfg.fim);
+  const mLeads=M.investimento/M.cpl, mQ=mLeads*M.tx_qualif/100;
+  const mDia=mLeads/totD,mQDia=mQ/totD, mInvP=M.investimento/totD*Math.max(dc,0);
+  const cpm=dv(T.sp*1000,T.im),ctr=dv(T.cl*100,T.im),con=dv(T.lpv*100,T.cl),cv=dv(L.n*100,T.lpv),tq=dv(L.q*100,L.n);
+  const cpl=dv(T.sp,L.n),cpq=dv(T.sp,L.q);
+  const st=(l,v,s)=>`<div class="st"><div class="l">${l}</div><div class="v">${v}</div>${s}</div>`;
+  const rt=(n,v,m,up,fm)=>`<div class="rate"><span class="p ${bgc(v,m,up)}">${fm(v)}</span><span class="n">${n}</span><span class="pill"><i>META</i>${fm(m)}</span></div>`;
+  let h=`<section class="card"><div class="ct"><span class="bar-l"></span><span class="t2">${D.cfg.nome.replace(/ (\S+)$/,' <em>$1</em>')}</span><span class="chip">Investimento no período · ${R(T.sp)}</span><span class="r">${ddmes(a)} → ${ddmes(b)}</span></div>
+  <div class="funnel">
+   <div class="st"><div class="l">CPM</div><div class="v ${cls(cpm,M.cpm,false)}">${R(cpm)}</div><span class="pill"><i>META</i>${R(M.cpm)}</span><div class="s" style="margin-top:6px">${nf(T.im)} impressões</div></div>
+   ${rt('CTR',ctr,M.ctr,true,v=>P(v))}
+   ${st('Cliques no link',nf(T.cl),`<div class="s">CPC ${R(dv(T.sp,T.cl))}</div>`)}
+   ${rt('Connect',con,M.connect,true,v=>P(v))}
+   ${st('Visitas LP',nf(T.lpv),`<div class="s">Custo/visita ${R(dv(T.sp,T.lpv))}</div>`)}
+   ${rt('Conv. página',cv,M.conv_pagina,true,v=>P(v))}
+   ${st('Leads',nf(L.n),`<span class="pill"><i>META</i>${nf(mLeads)}</span>`)}
+   ${rt('Tx qualificação',tq,M.tx_qualif,true,v=>P(v))}
+   ${st('Leads qualificados',nf(L.q),`<span class="pill"><i>META</i>${nf(mQ)}</span>`)}
+  </div>
+  <div class="kpis">
+   <div class="kpi"><div class="v">${R(T.sp)}</div><div class="s">Investimento <em>(meta ${R(M.investimento)})</em></div></div>
+   <div class="kpi"><div class="v ${cls(cpl,M.cpl,false)}">${R(cpl)}</div><div class="s">Custo por lead <em>(meta ${R(M.cpl)})</em></div></div>
+   <div class="kpi"><div class="v ${cls(cpq,M.cpq,false)}">${R(cpq)}</div><div class="s">Custo por lead qualificado <em>(meta ${R(M.cpq)})</em></div></div>
+   <div class="kpi"><div class="v ${cls(dv(L.n,dc),mDia,true)}">${nf(dv(L.n,dc))}</div><div class="s">Ritmo leads/dia <em>(meta ${nf(mDia)})</em></div></div>
+   <div class="kpi"><div class="v ${cls(dv(L.q,dc),mQDia,true)}">${nf(dv(L.q,dc))}</div><div class="s">Ritmo leads qualificados/dia <em>(meta ${nf(mQDia)})</em></div></div>
+  </div></section>`;
+
+  // projeção: sempre sobre a captação inteira
+  {const all=agg(D.md),AL=ldsum(D.leads);const dcap=ndias(D.cfg.inicio,HOJE<D.cfg.fim?HOJE:D.cfg.fim)-(HOJE<=D.cfg.fim?1-D.frac:0);
+   const k=totD/Math.max(dcap,0.01),pl=AL.n*k,pq=AL.q*k,pi=all.sp*k,falta=Math.max(0,Math.ceil(totD-dcap));
+   h+=`<section class="card"><div class="ct"><h2>Projeção no ritmo atual</h2><span class="r">${nf(dcap,1)} de ${totD} dias · faltam ${falta}</span></div>
+   <div class="proj">
+    <div class="pb"><div class="v ${cls(pl,mLeads,true)}">${nf(pl)}</div><div class="s">Leads projetados (meta ${nf(mLeads)})</div><div class="s2">${nf(pl/mLeads*100)}% da meta · hoje ${nf(AL.n)}</div><div class="prog"><div style="width:${Math.min(100,AL.n/mLeads*100)}%"></div></div></div>
+    <div class="pb"><div class="v ${cls(pq,mQ,true)}">${nf(pq)}</div><div class="s">Leads qualificados projetados (meta ${nf(mQ)})</div><div class="s2">${nf(pq/mQ*100)}% da meta · hoje ${nf(AL.q)}</div><div class="prog"><div style="width:${Math.min(100,AL.q/mQ*100)}%"></div></div></div>
+    <div class="pb"><div class="v">${R(all.sp)}</div><div class="s">Investido até agora</div><div class="v" style="margin-top:12px">${R(pi)}</div><div class="s">Investimento projetado (meta ${R(M.investimento)})</div></div>
+   </div><div class="foot">Média ${R(dv(all.sp,dcap))}/dia · Custo/lead qualificado projetado ${R(dv(pi,pq))} · captação de ${ddmm(D.cfg.inicio)} a ${ddmm(D.cfg.fim)}</div></section>`;}
+
+  // grupos de WhatsApp: contagem digitada no painel (api/grupos), % calculada sozinha.
+  // Cada grupo tem um tipo: 'q' (leads qualificados) ou 'd' (desqualificados). O painel começa com um de cada
+  // (grupos.tipos no metas.json) e dá para criar outros dos dois tipos; a entrada é medida contra o público do tipo.
+  // Saída = quanto cada grupo caiu em relação ao maior número já registrado nele (histórico de uma contagem por dia,
+  // guardado pela api/grupos). Cada grupo tem um id fixo (q1, d1…) para o histórico não se perder ao criar ou remover grupos.
+  {const g0=GR||D.cfg.grupos||{},ct=(D.cfg.grupos||{}).tipos||['q','d'];let mem=g0.membros||[],tp=g0.tipos;
+   if(!tp||tp.length!==mem.length){if(!mem.length||mem.length===ct.length){tp=ct;mem=ct.map((_,i)=>+mem[i]||0)}else tp=mem.map(()=>'q')}
+   const ids=g0.ids&&g0.ids.length===mem.length?g0.ids:gids(tp),hist=g0.hist||[];
+   const gs=tp.map((t,i)=>{const v=+mem[i]||0,id=ids[i];return{t:t==='d'?'d':'q',v,id,pk:Math.max(v,...hist.map(x=>+(x.m||{})[id]||0))}}),rots=grotulos(gs.map(g=>g.t));
+   const sm=(f,t)=>gs.reduce((x,g)=>x+(!t||g.t===t?f(g):0),0),fpk=g=>g.pk,fsai=g=>g.pk-g.v,temH=hist.length>1;
+   const tl=D.leads.length,tq=D.leads.reduce((x,l)=>x+l[5],0);
+   const sq=gs.reduce((x,g)=>x+(g.t==='q'?g.v:0),0),sd=gs.reduce((x,g)=>x+(g.t==='d'?g.v:0),0),t=sq+sd;
+   const lin=(g,i)=>`<label class="gi" data-t="${g.t}" data-id="${g.id}"><span>${rots[i]}</span><input type="number" min="0" inputmode="numeric" value="${g.v||''}"><button type="button" class="gx" title="Remover grupo" aria-label="Remover grupo">×</button></label>`;
+   h+=`<section class="card grp"><div class="ct"><h2>Grupos de WhatsApp</h2><span class="r">${g0.atualizado?'contagem de '+g0.atualizado:'sem contagem'}</span>${GAPI?`<button class="btn out" id="ged" style="margin-left:12px">${GED?'Cancelar':'Editar contagem'}</button>`:''}</div>
+   <div class="gp"><div class="pb"><div class="v" id="gt">${nf(t)}</div><div class="s">Pessoas nos grupos <em>(${gs.length} grupos)</em></div><div class="s2">${gs.map((g,i)=>rots[i]+' '+nf(g.v)).join(' · ')}</div></div>
+   <div class="pb"><div class="v" id="gpc">${P(dv(t*100,tl),0)}</div><div class="s">Entrada no grupo <em id="gde">(${nf(t)} de ${nf(tl)} leads)</em></div><div class="s2">Qualificados ${P(dv(sq*100,tq),0)} (${nf(sq)} de ${nf(tq)} leads qualificados) · Desqualificados ${P(dv(sd*100,tl-tq),0)} (${nf(sd)} de ${nf(tl-tq)} não qualificados)</div></div>
+   <div class="pb"><div class="v">${temH?P(dv(sm(fsai)*100,sm(fpk)),1):'—'}</div><div class="s">Taxa de saída <em>${temH?`(${nf(sm(fsai))} saíram · pico de ${nf(sm(fpk))})`:'(aparece a partir da 2ª contagem)'}</em></div>${temH?`<div class="s2">Qualificados ${P(dv(sm(fsai,'q')*100,sm(fpk,'q')),1)} (${nf(sm(fsai,'q'))} de ${nf(sm(fpk,'q'))}) · Desqualificados ${P(dv(sm(fsai,'d')*100,sm(fpk,'d')),1)} (${nf(sm(fsai,'d'))} de ${nf(sm(fpk,'d'))})</div>`:''}</div></div>
+   ${GED?`<form class="ge" id="gf"><div class="gl" id="gl">${gs.map(lin).join('')}</div>
+     <div class="ga"><button type="button" class="btn out" data-add="q">+ Grupo de qualificados</button><button type="button" class="btn out" data-add="d">+ Grupo de desqualificados</button></div>
+     <div class="ga"><input type="password" id="gpin" placeholder="PIN" autocomplete="off" inputmode="numeric"><button class="btn gold" type="submit">Salvar</button><span class="gm" id="gm"></span></div>
+     <div class="note" style="margin:10px 0 0">Digite quantas pessoas há em cada grupo hoje. Se abrir um grupo novo, crie o campo dele com os botões acima. O total, a entrada e a saída são calculados sozinhos e todos que abrem o painel passam a ver o número novo. A saída compara cada grupo com o maior número já registrado nele.</div></form>`:''}
+   </section>`;}
+
+  // dia a dia
+  {const dm=by(md,r=>r[0]),dl=by(ld,l=>l[0]);const dias=[...new Set([...dm.keys(),...dl.keys()])].sort();
+   h+=`<section class="card"><div class="ct"><h2>Funil dia a dia</h2></div><div class="note">Metas: CPM ${R(M.cpm)} · CTR ${P(M.ctr,0)} · Connect ${P(M.connect,0)} · Conv. página ${P(M.conv_pagina,0)} · Tx qualif. ${P(M.tx_qualif,0)}</div><div class="tw"><table><thead><tr><th>Dia</th><th>Investimento</th><th>Impressões</th><th>CPM</th><th>Cliques</th><th>CTR</th><th>Visitas</th><th>Connect</th><th>Leads</th><th>Conv. página</th><th>Qualificados</th><th>Tx qualif.</th><th>Custo/lead</th><th>Custo/qualif.</th></tr></thead><tbody>`;
+   for(const d of dias){const t=agg(dm.get(d)||[]),l=ldsum(dl.get(d)||[]);const hj=d===HOJE;
+     const c=(v,m,up)=>hj?'':cls(v,m,up);
+     h+=`<tr class="${hj?'hj':''}"><td>${ddmm(d)} <span class="dsm">${['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'][new Date(d+'T12:00:00').getDay()]}</span>${hj?` · hoje até ${D.hora}`:''}</td><td>${R(t.sp)}</td><td>${nf(t.im)}</td><td class="${c(dv(t.sp*1000,t.im),M.cpm)}">${R(dv(t.sp*1000,t.im))}</td><td>${nf(t.cl)}</td><td class="${c(dv(t.cl*100,t.im),M.ctr,1)}">${P(dv(t.cl*100,t.im))}</td><td>${nf(t.lpv)}</td><td class="${c(dv(t.lpv*100,t.cl),M.connect,1)}">${P(dv(t.lpv*100,t.cl),0)}</td><td>${nf(l.n)}</td><td class="${c(dv(l.n*100,t.lpv),M.conv_pagina,1)}">${P(dv(l.n*100,t.lpv),0)}</td><td>${nf(l.q)}</td><td class="${c(dv(l.q*100,l.n),M.tx_qualif,1)}">${P(dv(l.q*100,l.n),0)}</td><td class="${c(dv(t.sp,l.n),M.cpl)}">${R(dv(t.sp,l.n))}</td><td class="${c(dv(t.sp,l.q),M.cpq)}">${R(dv(t.sp,l.q))}</td></tr>`}
+   h+=`<tr class="tot"><td>Total</td><td>${R(T.sp)}</td><td>${nf(T.im)}</td><td>${R(cpm)}</td><td>${nf(T.cl)}</td><td>${P(ctr)}</td><td>${nf(T.lpv)}</td><td>${P(con,0)}</td><td>${nf(L.n)}</td><td>${P(cv,0)}</td><td>${nf(L.q)}</td><td>${P(tq,0)}</td><td>${R(cpl)}</td><td>${R(cpq)}</td></tr></tbody></table></div></section>`;}
+
+  // campanhas
+  {const cm=by(md,r=>r[1]),cl=by(ld,l=>l[1]);const sem=ldsum(cl.get(-1)||[]);
+   const rows=D.camps.map((c,i)=>({c,t:agg(cm.get(i)||[]),l:ldsum(cl.get(i)||[])})).filter(x=>x.t.sp>0||x.l.n>0).sort((x,y)=>y.t.sp-x.t.sp);
+   h+=`<section class="card"><div class="ct"><h2>Campanhas ${D.cfg.filtro_campanha}</h2></div><div class="note">Tráfego direto da Meta · leads pelo formulário do HubSpot (utm_campaign) · ${nf(sem.n)} lead${sem.n===1?'':'s'} sem campanha identificada · clique no nome para ver completo</div><div class="tw"><table><thead><tr><th>Campanha</th><th>Investimento</th><th>Impressões</th><th>CPM</th><th>Cliques</th><th>CPC</th><th>Visitantes LP</th><th>Leads</th><th>Custo/lead</th><th>Leads qualif.</th><th>Custo/lead qualif.</th></tr></thead><tbody>`;
+   for(const x of rows){const t=x.t,l=x.l;h+=`<tr><td class="cn" title="${x.c.nome}">${x.c.nome}</td><td>${R(t.sp)}</td><td>${nf(t.im)}</td><td>${R(dv(t.sp*1000,t.im))}</td><td>${nf(t.cl)}</td><td>${R(dv(t.sp,t.cl))}</td><td>${nf(t.lpv)}</td><td>${nf(l.n)}</td><td class="${cls(dv(t.sp,l.n),M.cpl)}">${R(dv(t.sp,l.n))}</td><td>${nf(l.q)}</td><td class="${cls(dv(t.sp,l.q),M.cpq)}">${R(dv(t.sp,l.q))}</td></tr>`}
+   if(sem.n)h+=`<tr><td style="color:var(--tx3)">Sem campanha identificada</td><td></td><td></td><td></td><td></td><td></td><td></td><td>${nf(sem.n)}</td><td></td><td>${nf(sem.q)}</td><td></td></tr>`;
+   h+=`<tr class="tot"><td>Total</td><td>${R(T.sp)}</td><td>${nf(T.im)}</td><td>${R(cpm)}</td><td>${nf(T.cl)}</td><td>${R(dv(T.sp,T.cl))}</td><td>${nf(T.lpv)}</td><td>${nf(L.n)}</td><td>${R(cpl)}</td><td>${nf(L.q)}</td><td>${R(cpq)}</td></tr></tbody></table></div></section>`;}
+
+  // quente x frio
+  {const tm=by(md,r=>D.camps[r[1]].temp),tl=by(ld,l=>l[1]<0?'Sem tag':D.camps[l[1]].temp);
+   const ks=['Quente','Frio','Sem tag'].filter(k=>tm.has(k)||tl.has(k));
+   h+=`<section class="card"><div class="ct"><h2>Público quente × frio</h2></div><div class="tw"><table><thead><tr class="grp"><th></th><th colspan="5">Captação</th><th colspan="3">Mídia</th><th colspan="3">Tráfego</th></tr><tr><th>Público</th><th>Investimento</th><th>Leads</th><th>Custo/lead</th><th>Leads qualificados</th><th>Custo/lead qualif.</th><th>CPM</th><th>CTR</th><th>Connect</th><th>Impressões</th><th>Cliques</th><th>CPC</th></tr></thead><tbody>`;
+   const row=(k,t,l,tot)=>`<tr class="${tot?'tot':''}"><td>${k}</td><td>${t.sp?R(t.sp):''}</td><td>${nf(l.n)}</td><td class="${tot||!t.sp?'':cls(dv(t.sp,l.n),M.cpl)}">${t.sp?R(dv(t.sp,l.n)):'—'}</td><td>${nf(l.q)} <span class="sm">(${P(dv(l.q*100,L.q),1)})</span></td><td class="${tot||!t.sp?'':cls(dv(t.sp,l.q),M.cpq)}">${t.sp?R(dv(t.sp,l.q)):'—'}</td><td>${t.im?R(dv(t.sp*1000,t.im)):''}</td><td>${t.im?P(dv(t.cl*100,t.im)):''}</td><td>${t.cl?P(dv(t.lpv*100,t.cl)):''}</td><td>${t.im?nf(t.im):''}</td><td>${t.cl?nf(t.cl):''}</td><td>${t.cl?R(dv(t.sp,t.cl)):''}</td></tr>`;
+   for(const k of ks)h+=row(k,agg(tm.get(k)||[]),ldsum(tl.get(k)||[]));
+   h+=row('Total',T,L,1)+`</tbody></table></div></section>`;}
+
+  // vídeo x estático (formato vem do nome do criativo: [VD] ou [IMG])
+  {const fmt=i=>{if(i<0)return 'Não identificado';const n=(D.nomes[i]||'').toUpperCase();return /\[(VD|VID|VIDEO)\]/.test(n)?'Vídeo':/\[(IMG|EST|ESTATICO)\]/.test(n)?'Estático':'Não identificado'};
+   const fm=by(md,r=>fmt(r[2])),fl=by(ld,l=>fmt(l[2]));
+   const ks=['Vídeo','Estático','Não identificado'].filter(k=>fm.has(k)||fl.has(k));
+   const nc=k=>new Set((fm.get(k)||[]).filter(r=>r[5]>0).map(r=>r[2])).size;
+   const box=k=>{const t=agg(fm.get(k)||[]),l=ldsum(fl.get(k)||[]),cq=dv(t.sp,l.q),tx=dv(l.q*100,l.n);
+     return `<div class="pb vx"><div class="ml sm">${k==='Vídeo'?'VÍDEOS':'ESTÁTICOS'} · ${nc(k)} criativos</div><div class="v">${R(t.sp)}</div><div class="s2">${P(dv(t.sp*100,T.sp),0)} do investimento</div>
+      <div class="gr"><div>Custo por lead<b class="${cls(dv(t.sp,l.n),M.cpl)}">${R(dv(t.sp,l.n))}</b></div><div>Custo por MQL<b class="${cls(cq,M.cpq)}">${R(cq)}</b></div><div>Taxa de qualificação<b class="${cls(tx,M.tx_qualif,true)}">${P(tx,1)}</b></div><div>Leads · MQL<b>${nf(l.n)} · ${nf(l.q)}</b></div></div></div>`};
+   h+=`<section class="card"><div class="ct"><h2>Vídeo × Estático</h2><span class="r">MQL = lead qualificado (faturamento a partir de 100 mil/mês)</span></div>
+   <div class="vxg">${['Vídeo','Estático'].filter(k=>ks.includes(k)).map(box).join('')}</div>
+   <div class="note">Formato pelo nome do criativo ([VD] ou [IMG]) · lead ligado ao criativo pelo utm_term · metas: custo/lead ${R(M.cpl)}, custo/MQL ${R(M.cpq)}, qualificação ${P(M.tx_qualif,0)}</div>
+   <div class="tw"><table><thead><tr><th>Formato</th><th>Investimento</th><th>% do invest.</th><th>Leads</th><th>Custo/lead</th><th>MQL</th><th>Custo/MQL</th><th>Tx qualif.</th><th>CTR</th><th>Conv. página</th></tr></thead><tbody>`;
+   const row=(k,t,l,tot)=>`<tr class="${tot?'tot':''}"><td>${k}</td><td>${t.sp?R(t.sp):'—'}</td><td>${t.sp?P(dv(t.sp*100,T.sp),0):'—'}</td><td>${nf(l.n)}</td><td class="${tot||!t.sp?'':cls(dv(t.sp,l.n),M.cpl)}">${t.sp?R(dv(t.sp,l.n)):'—'}</td><td>${nf(l.q)}</td><td class="${tot||!t.sp?'':cls(dv(t.sp,l.q),M.cpq)}">${t.sp?R(dv(t.sp,l.q)):'—'}</td><td class="${tot?'':cls(dv(l.q*100,l.n),M.tx_qualif,true)}">${P(dv(l.q*100,l.n),1)}</td><td>${t.im?P(dv(t.cl*100,t.im)):'—'}</td><td>${t.lpv?P(dv(l.n*100,t.lpv),1):'—'}</td></tr>`;
+   for(const k of ks)h+=row(k,agg(fm.get(k)||[]),ldsum(fl.get(k)||[]));
+   h+=row('Total',T,L,1)+`</tbody></table></div>`;
+   // mesmo corte por público, para não confundir formato com mix de quente/frio
+   const tp=r=>D.camps[r[1]].temp, tpl=l=>l[1]<0?'Sem tag':D.camps[l[1]].temp;
+   const cm2=by(md,r=>tp(r)+'|'+fmt(r[2])),cl2=by(ld,l=>tpl(l)+'|'+fmt(l[2]));
+   let sub='';for(const p of ['Quente','Frio'])for(const k of ['Vídeo','Estático']){const t=agg(cm2.get(p+'|'+k)||[]),l=ldsum(cl2.get(p+'|'+k)||[]);if(t.sp||l.n)sub+=row(p+' · '+k,t,l)}
+   if(sub)h+=`<div class="note" style="margin-top:18px">Por público</div><div class="tw"><table><thead><tr><th>Público · formato</th><th>Investimento</th><th>% do invest.</th><th>Leads</th><th>Custo/lead</th><th>MQL</th><th>Custo/MQL</th><th>Tx qualif.</th><th>CTR</th><th>Conv. página</th></tr></thead><tbody>${sub}</tbody></table></div>`;
+   h+=`</section>`;}
+
+  // páginas
+  {const pm=by(md,r=>r[3]),pl=by(ld,l=>l[3]);const ks=[...new Set([...pm.keys(),...pl.keys()])].map(i=>({k:D.paginas[i],t:agg(pm.get(i)||[]),l:ldsum(pl.get(i)||[])})).filter(x=>x.t.sp>0||x.l.n>0).sort((x,y)=>y.l.n-x.l.n||y.t.sp-x.t.sp);
+   const PG=D.pags||{};
+   h+=`<section class="card"><div class="ct"><h2>Páginas que rodaram</h2><span class="r">primeira dobra de cada página no celular · ordem por leads · investimento pela URL do anúncio · leads pela página do formulário</span></div><div class="pk">
+    <div class="pb"><div class="v">${nf(T.lpv)}</div><div class="pt">Visitas na página</div><div class="s2">landing page views no Meta</div></div>
+    <div class="pb"><div class="v ${cls(cv,M.conv_pagina,true)}">${P(cv,1)}</div><div class="pt">Conversão da página</div><div class="s2">leads ÷ visitas · meta ${P(M.conv_pagina,0)}</div></div>
+    <div class="pb"><div class="v ${cls(con,M.connect,true)}">${P(con,1)}</div><div class="pt">Connect rate</div><div class="s2">visitas ÷ cliques no link · meta ${P(M.connect,0)}</div></div></div>
+    <div class="pgs">`;
+   ks.forEach((x,i)=>{const t=x.t,l=x.l,g=PG[x.k]||{},yt=g.tipo==='yt',tag=g.href?`a href="${g.href}" target="_blank" rel="noopener" title="Abrir a página"`:'div';
+     const tq_=dv(l.q*100,l.n),cv_=dv(l.n*100,t.lpv),cn_=dv(t.lpv*100,t.cl),cl_=dv(t.sp,l.n),cq_=dv(t.sp,l.q);
+     const m=(r,v,c)=>`<div><span>${r}</span><b class="${c||''}">${v}</b></div>`;
+     h+=`<div class="pgc"><${tag} class="im${g.img?'':' vz'}" style="${g.img?`background-image:url('${g.img}')`:''}"><span class="tg">${yt?'YouTube':'Página'}</span><span class="rk">#${i+1}</span>${g.img?'':`<em>${yt?'link para a live no YouTube<br>campanha de lembrete · sem formulário':'sem imagem da página'}</em>`}</${g.href?'a':'div'}>
+      <div class="bd"><div><${tag} class="nm">${g.url||x.k}</${g.href?'a':'div'}>${g.url&&g.url!==x.k?`<div class="lb">${x.k}</div>`:''}</div>
+      <div class="gr">${m('Investimento',R(t.sp))}${m('Leads',nf(l.n))}${m('Leads qualif.',nf(l.q))}
+       ${m('% Qualif.',P(tq_,0),cls(tq_,M.tx_qualif,true))}${m('Conversão',yt?'—':P(cv_,1),yt?'':cls(cv_,M.conv_pagina,true))}${m('Connect',P(cn_,0),cls(cn_,M.connect,true))}
+       ${m('Custo/lead',R(cl_),cls(cl_,M.cpl))}${m('Custo/lead qualif.',R(cq_),cls(cq_,M.cpq))}${m('Visitas',nf(t.lpv))}</div></div></div>`});
+   h+=`</div></section>`;}
+
+  // faixas
+  // origem dos leads: UTM do formulário (HubSpot) — mídia paga × orgânico e outras
+  if(D.origens){const om=by(ld,l=>l[8]);const O=[...om.keys()].map(i=>({k:(D.origens[i]||['Sem origem',0])[0],pg:!!(D.origens[i]||[0,0])[1],l:ldsum(om.get(i))})).sort((x,y)=>y.l.n-x.l.n);
+   const som=a=>({n:a.reduce((x,o)=>x+o.l.n,0),q:a.reduce((x,o)=>x+o.l.q,0)}),PG=O.filter(o=>o.pg),OR=O.filter(o=>!o.pg),sp=som(PG),so=som(OR);
+   const pc=(a,b)=>P(dv(a*100,b),0),tx=l=>dv(l.q*100,l.n);
+   // investimento: todo o gasto do período na Meta fica na linha da Meta; outras mídias pagas não têm gasto coletado
+   const inv=o=>o.pg&&/^Meta/.test(o.k)?T.sp:NaN;
+   const lin=(nome,l,iv,c)=>`<tr class="${c||''}"><td>${nome}</td><td>${nf(l.n)}</td><td>${nf(l.q)}</td><td class="${c?'':cls(tx(l),M.tx_qualif,true)}">${P(tx(l),0)}</td><td>${R(iv)}</td><td class="${cls(dv(iv,l.n),M.cpl)}">${R(dv(iv,l.n))}</td><td class="${cls(dv(iv,l.q),M.cpq)}">${R(dv(iv,l.q))}</td><td>${pc(l.n,L.n)}</td></tr>`;
+   h+=`<section class="card"><div class="ct"><h2>Origem dos leads</h2><span class="r">HubSpot: leads = pessoas que preencheram o formulário · origem pela UTM do formulário · qualificado = faturamento a partir de R$ 100 mil/mês</span></div><div class="pk">
+    <div class="pb dq"><div class="v">${nf(L.n)}</div><div class="pt">Leads em todas as origens</div><div class="s2">${nf(L.q)} qualificados · ${P(tq,0)} de qualificação</div></div>
+    <div class="pb"><div class="v">${nf(sp.n)}</div><div class="pt">Mídia paga</div><div class="s2">${pc(sp.n,L.n)} dos leads · ${nf(sp.q)} qualificados · ${R(dv(T.sp,sp.n))} por lead</div></div>
+    <div class="pb"><div class="v">${nf(so.n)}</div><div class="pt">Orgânico e outras</div><div class="s2">${pc(so.n,L.n)} dos leads · ${nf(so.q)} qualificados · ${P(tx(so),0)} de qualificação</div></div></div>
+    <div class="tw og"><table><thead><tr><th>Origem</th><th>Leads</th><th>Qualificados</th><th>% qualif.</th><th>Investimento</th><th>Custo/lead</th><th>Custo/lead qualif.</th><th>% dos leads</th></tr></thead><tbody>`;
+   for(const o of PG)h+=lin(o.k,o.l,inv(o));
+   h+=lin('Mídia paga · total',sp,T.sp,'sub');
+   for(const o of OR)h+=lin(o.k,o.l,NaN);
+   h+=lin('Orgânico e outras · total',so,NaN,'sub');
+   h+=lin('Todas as origens',L,NaN,'tot fim');
+   h+=`</tbody></table></div></section>`;}
+  {const fm=by(ld,l=>l[4]);const ks=[...fm.keys()].map(k=>({k,n:fm.get(k).length})).sort((x,y)=>y.n-x.n);const mx=Math.max(1,...ks.map(x=>x.n));
+   h+=`<section class="card"><div class="ct"><h2>Faixa de faturamento</h2><span class="r">custo = investimento ÷ leads da faixa</span></div><div class="fx">`;
+   for(const x of ks)h+=`<div class="fr"><div class="t">${x.k<0?'Não informado':D.faixas[x.k]}</div><div class="bb"><div class="${x.k===0?'lo':''}" style="width:${x.n/mx*100}%"></div></div><div class="q">${nf(x.n)} (${P(x.n*100/L.n,1)}) · ${R(dv(T.sp,x.n))}</div></div>`;
+   h+=`</div></section>`;}
+
+  // mapa: estado do lead pelo DDD do telefone; investimento e cliques por estado vêm da Meta (região).
+  // A Meta não informa visitas à página por estado, então a conversão aqui é lead ÷ clique no link.
+  if(BR&&D.ufs){const MIN=5;
+   const lu=by(ld.filter(l=>l[7]>=0),l=>l[7]),ru=by((D.reg||[]).filter(r=>r[0]>=a&&r[0]<=b),r=>r[1]);
+   const E=D.ufs.map((u,i)=>{const l=ldsum(lu.get(i)||[]);let sp=0,cl=0;for(const r of ru.get(i)||[]){sp+=r[2];cl+=r[4]}
+     return{i,uf:u[0],nome:u[1],reg:u[2],n:l.n,q:l.q,sp,cl,tq:dv(l.q*100,l.n),cv:dv(l.n*100,cl),cpl:dv(sp,l.n),cpq:dv(sp,l.q)}});
+   const RG=['Norte','Nordeste','Centro-Oeste','Sudeste','Sul'].map(k=>{const xs=E.filter(e=>e.reg===k),sm=f=>xs.reduce((x,e)=>x+e[f],0),n=sm('n'),q=sm('q'),sp=sm('sp'),cl=sm('cl');
+     return{k,n,q,sp,cl,tq:dv(q*100,n),cv:dv(n*100,cl),cpl:dv(sp,n),cpq:dv(sp,q)}});
+   const mCv=M.connect*M.conv_pagina/100;const semUF=ld.length-E.reduce((x,e)=>x+e.n,0);
+   const MET={tq:['Tx qualificação',e=>e.tq,v=>P(v,0),'maior'],cv:['Conv. clique → lead',e=>e.cv,v=>P(v,0),'maior'],n:['Leads',e=>e.n,v=>nf(v),'mais'],cpq:['Custo/lead qualif.',e=>e.cpq,v=>R(v),'maior']};
+   const[mt,mf,mfm]=MET[MAPA];const taxa=MAPA!=='n';
+   const vale=e=>isFinite(mf(e))&&(taxa?e.n>=MIN:e.n>0);
+   const okE=E.filter(vale),lo=Math.min(...okE.map(mf)),hi=Math.max(...okE.map(mf));
+   const op=e=>!vale(e)?null:(hi>lo?.14+.86*(mf(e)-lo)/(hi-lo):1);
+   const PEQ=new Set(['DF','SE','AL','PB','RN','ES','RJ']);
+   const paths=E.map(e=>{const g=BR.uf[e.uf];if(!g)return'';const o=op(e);return `<path d="${g.d}" data-i="${e.i}" class="${o===null?(e.n?'pc':'sd'):''}"${o===null?'':` style="fill-opacity:${o.toFixed(2)}"`}/>`}).join('');
+   const labs=E.map(e=>{const g=BR.uf[e.uf];return !g||PEQ.has(e.uf)?'':`<text x="${g.c[0]}" y="${g.c[1]}">${e.uf}</text>`}).join('');
+   const top=(xs,f)=>xs.filter(x=>x.n>=MIN&&isFinite(f(x))).sort((x,y)=>f(y)-f(x))[0];
+   const br=top(RG,x=>x.tq),be=top(E,x=>x.tq),bq=[...E].sort((x,y)=>y.q-x.q)[0];
+   h+=`<section class="card"><div class="ct"><h2>Mapa do Brasil · ${mt.toLowerCase()} por estado</h2><div class="seg" style="margin-left:auto" id="mpm">${Object.entries(MET).map(([k,v])=>`<button data-m="${k}" class="${MAPA===k?'on':''}">${v[0]}</button>`).join('')}</div></div>
+   <div class="pk">
+    <div class="pb"><div class="ml sm">REGIÃO COM MAIOR TX DE QUALIFICAÇÃO</div><div class="v">${br?br.k:'—'}</div><div class="s2">${br?`${P(br.tq,0)} · ${nf(br.q)} de ${nf(br.n)} leads`:'ainda sem leads suficientes'}</div></div>
+    <div class="pb"><div class="ml sm">ESTADO COM MAIOR TX DE QUALIFICAÇÃO</div><div class="v">${be?be.nome:'—'}</div><div class="s2">${be?`${P(be.tq,0)} · ${nf(be.q)} de ${nf(be.n)} leads · mínimo de ${MIN} leads`:`nenhum estado com ${MIN} leads ou mais`}</div></div>
+    <div class="pb"><div class="ml sm">ESTADO COM MAIS LEADS QUALIFICADOS</div><div class="v">${bq&&bq.q?bq.nome:'—'}</div><div class="s2">${bq&&bq.q?`${nf(bq.q)} qualificados · ${P(dv(bq.q*100,L.q),0)} do total`:''}</div></div>
+   </div>
+   <div class="mapg"><div class="mapb"><svg class="mapa" viewBox="0 0 ${BR.vb[0]} ${BR.vb[1]}" role="img" aria-label="Mapa do Brasil por estado: ${mt}">${paths}${labs}</svg><div class="mtip" id="mtip" hidden></div>
+     <div class="mleg">${okE.length?`<span>${mfm(lo)}</span><i></i><span>${mfm(hi)}</span>`:''}<em>${taxa?`tracejado: menos de ${MIN} leads`:'cinza: sem leads'}</em></div></div>
+    <div><div class="tw"><table><thead><tr><th>Região</th><th>Leads</th><th>Qualificados</th><th>Tx qualif.</th><th>Conv. clique → lead</th><th>Investimento</th><th>Custo/lead</th><th>Custo/lead qualif.</th></tr></thead><tbody>`;
+   const lr=(k,x,c)=>`<tr class="${c||''}"><td>${k}</td><td>${nf(x.n)}</td><td>${nf(x.q)}</td><td class="${c?'':cls(x.tq,M.tx_qualif,true)}">${P(x.tq,0)}</td><td class="${c?'':cls(x.cv,mCv,true)}">${P(x.cv,0)}</td><td>${R(x.sp)}</td><td class="${c?'':cls(x.cpl,M.cpl)}">${R(x.cpl)}</td><td class="${c?'':cls(x.cpq,M.cpq)}">${R(x.cpq)}</td></tr>`;
+   for(const x of [...RG].sort((x,y)=>(isFinite(y.tq)?y.tq:-1)-(isFinite(x.tq)?x.tq:-1)))h+=lr(x.k,x);
+   {const n=RG.reduce((x,r)=>x+r.n,0),q=RG.reduce((x,r)=>x+r.q,0),sp=RG.reduce((x,r)=>x+r.sp,0),cl=RG.reduce((x,r)=>x+r.cl,0);h+=lr('Total',{n,q,sp,cl,tq:dv(q*100,n),cv:dv(n*100,cl),cpl:dv(sp,n),cpq:dv(sp,q)},'tot')}
+   h+=`</tbody></table></div><div class="note" style="margin:12px 0 0">Estado do lead pelo DDD do telefone informado no formulário · investimento e cliques por estado pela localização que a Meta informa · conv. clique → lead = leads ÷ cliques no link (a Meta não informa visitas à página por estado; meta ${P(mCv,0)} = connect × conv. página)${semUF?` · ${nf(semUF)} lead${semUF===1?'':'s'} sem estado identificado`:''}</div></div></div>
+   <div class="note" style="margin-top:18px">Por estado · ordenado por ${mt.toLowerCase()} · estados com menos de ${MIN} leads ficam no fim, em cinza</div>
+   <div class="tw"><table><thead><tr><th>Estado</th><th>Região</th><th>Leads</th><th>Qualificados</th><th>Tx qualif.</th><th>Conv. clique → lead</th><th>Investimento</th><th>Custo/lead</th><th>Custo/lead qualif.</th></tr></thead><tbody>`;
+   const ord=e=>isFinite(mf(e))?mf(e):-1;
+   for(const e of E.filter(e=>e.n>0).sort((x,y)=>(y.n>=MIN)-(x.n>=MIN)||ord(y)-ord(x)||y.n-x.n)){const pc=e.n<MIN;
+     h+=`<tr class="${pc?'hj':''}"><td>${e.nome}</td><td>${e.reg}</td><td>${nf(e.n)}</td><td>${nf(e.q)}</td><td class="${pc?'':cls(e.tq,M.tx_qualif,true)}">${P(e.tq,0)}</td><td class="${pc?'':cls(e.cv,mCv,true)}">${P(e.cv,0)}</td><td>${R(e.sp)}</td><td class="${pc?'':cls(e.cpl,M.cpl)}">${R(e.cpl)}</td><td class="${pc?'':cls(e.cpq,M.cpq)}">${R(e.cpq)}</td></tr>`}
+   h+=`</tbody></table></div></section>`;
+   MAPA_E=E;}
+
+  // criativos
+  {const cm=by(md,r=>r[2]),cl=by(ld,l=>l[2]);
+   const fmtN=n=>/\[(VD|VID|VIDEO)\]/i.test(n)?'VD':/\[(IMG|EST|ESTATICO)\]/i.test(n)?'IMG':'';
+   const all=D.nomes.map((n,i)=>{const t=agg(cm.get(i)||[]),l=ldsum(cl.get(i)||[]);const anuncios=new Set((cm.get(i)||[]).map(r=>r[1])).size;return{n,t,l,anuncios,cpq:dv(t.sp,l.q),ctr:dv(t.cl*100,t.im)}}).filter(x=>x.t.sp>0);
+   const doF=all.filter(x=>(CRI==='T'||fmtN(x.n)===CRI)&&((D.cre[x.n]||{}).ativos||0)>0);const MINSP=M.cpq||0,MINIM=1000,fin=x=>isFinite(x.cpq)?x.cpq:1e12;
+   const fmtT=CRI==='VD'?'vídeos':CRI==='IMG'?'estáticos':'criativos';
+   const MC={cpq:{t:'custo/lead qualificado',ok:x=>x.t.sp>=MINSP,ord:(x,y)=>fin(x)-fin(y)||(isFinite(x.cpq)?y.t.sp-x.t.sp:x.t.sp-y.t.sp),hb:'menor custo por lead qualificado',hw:'maior custo por lead qualificado ou sem lead qualificado',nota:`Entra no ranking o criativo que já investiu ${R(MINSP)} no período (a meta de custo por lead qualificado) · abaixo disso fica em teste, sem posição`,tst:`investiram menos de ${R(MINSP)} no período`},
+     ctr:{t:'CTR',ok:x=>x.t.im>=MINIM,ord:(x,y)=>y.ctr-x.ctr||y.t.sp-x.t.sp,hb:'maior CTR',hw:'menor CTR',nota:`Entra no ranking o criativo com pelo menos ${nf(MINIM)} impressões no período · meta de CTR ${P(M.ctr)} · abaixo disso fica em teste, sem posição`,tst:`menos de ${nf(MINIM)} impressões no período`},
+     inv:{t:'investimento',ok:()=>true,ord:(x,y)=>y.t.sp-x.t.sp,hb:'maior investimento',hw:'menor investimento',nota:'Todos os criativos ativos com investimento no período entram no ranking',tst:''}},mc=MC[CRM]||MC.cpq;
+   const rk=doF.filter(mc.ok).sort(mc.ord),nb=Math.min(5,Math.ceil(rk.length/2)),best=rk.slice(0,nb),worst=rk.slice(nb).reverse().slice(0,5),teste=doF.filter(x=>!mc.ok(x)).sort((x,y)=>y.t.sp-x.t.sp);
+   const card=modo=>(x,i)=>{const cr=D.cre[x.n]||{},th=cr.thumb,lk=cr.ig||cr.fb||'';const dtn=n=>{const m=/\[(\d{2})(\d{2})(\d{4})\]/.exec(n);return m?m[3]+m[2]+m[1]:''},nms=[...(cr.nomes||[])].sort((a,b)=>dtn(a).localeCompare(dtn(b))||a.localeCompare(b)),lot=nms.map(n=>(/\[(\d{2})(\d{2})\d{4}\]/.exec(n)||[]).slice(1,3).join('/')).filter(Boolean),nome=nms.length>1?nms[0]:x.n;const nc=`${x.anuncios} campanha${x.anuncios===1?'':'s'}`,cq=x.l.q>0?R(x.cpq):'—';
+     const main=CRM==='ctr'?[P(x.ctr),'CTR',modo==='t'?'':cls(x.ctr,M.ctr,true)]:CRM==='inv'?[R(x.t.sp),'Investimento · '+nc,'']:x.l.q>0?[R(x.cpq),'Custo/lead qualificado',modo==='t'?'':cls(x.cpq,M.cpq)]:['—','Sem lead qualificado',modo==='t'?'':'b'];
+     const g3=CRM==='ctr'?`<div>Custo/lead qualif.<b>${cq}</b></div>`:`<div>CTR<b>${P(x.ctr)}</b></div>`,g5=CRM==='inv'?`<div style="grid-column:span 2">Custo/lead qualificado<b>${cq}</b></div>`:`<div style="grid-column:span 2">Investimento · ${nc}<b>${R(x.t.sp)}</b></div>`;
+     return `<div class="cc"><${lk?`a href="${lk}" target="_blank" rel="noopener" title="Abrir o anúncio no ${cr.ig?'Instagram':'Facebook'}"`:'div'} class="im" style="${th?`background-image:url('${th}')`:''}"><span class="rk">${modo==='t'?'Em teste':'#'+(i+1)}</span>${lk?`<span class="ig"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>Ver no ${cr.ig?'Instagram':'Facebook'}</span>`:''}</${lk?'a':'div'}><div class="bd"><div class="nm">${nome}${lot.length>1?`<span class="lt" title="${nms.join(' + ')}">unificado · lotes ${lot.join(' + ')}</span>`:''}</div><div><div class="mv ${main[2]}">${main[0]}</div><div class="ml">${main[1]}</div></div><div class="gr"><div>Leads<b>${nf(x.l.n)}</b></div><div>Qualificados<b>${nf(x.l.q)}</b></div>${g3}<div>Custo/lead<b>${R(dv(x.t.sp,x.l.n))}</b></div>${g5}</div></div></div>`};
+   const bt=(id,at,ops)=>`<div class="seg" id="${id}">${ops.map(([k,v])=>`<button data-c="${k}" class="${at===k?'on':''}">${v}</button>`).join('')}</div>`;
+   h+=`<section class="card"><div class="ct"><h2>Criativos · top 5 ${fmtT} por ${mc.t}</h2><div class="crf">${bt('crm',CRM,[['inv','Investimento'],['ctr','CTR'],['cpq','Custo/lead qualif.']])}${bt('cri',CRI,[['T','Todos'],['VD','Vídeo'],['IMG','Estático']])}</div></div>
+   <div class="note">Mesmo criativo somado nas ${D.camps.length} campanhas · o mesmo criativo subido em lotes diferentes (data diferente no nome) aparece unificado · lead ligado ao criativo pelo utm_term do formulário · só anúncios ativos agora (${doF.length} ${fmtT} ativos com investimento no período) · clique na imagem para abrir o anúncio</div>
+   <div class="note">${mc.nota}</div>
+   <div class="sub-h g">Top ${best.length||5}${CRM==='inv'?'':' melhores'} · ${mc.hb}</div>${best.length?`<div class="cg">${best.map(card('r')).join('')}</div>`:`<div class="foot">Nenhum criativo com volume para entrar no ranking no período</div>`}
+   <div class="sub-h ${CRM==='inv'?'n':'b'}">Top ${worst.length||5}${CRM==='inv'?'':' piores'} · ${mc.hw}</div>${worst.length?`<div class="cg">${worst.map(card('r')).join('')}</div>`:`<div class="foot">${rk.length?'Só há '+rk.length+' criativo'+(rk.length===1?'':'s')+' no ranking — sem lista de piores':'Nenhum criativo com volume para entrar no ranking no período'}</div>`}
+   ${teste.length?`<details class="crt"><summary class="sub-h n">Em teste · ${teste.length} ${teste.length===1?'criativo':'criativos'} · ${mc.tst} · ver</summary><div class="cg">${teste.map(card('t')).join('')}</div></details>`:''}</section>`;}
+
+  $('#app').innerHTML=h;menu();
+  document.querySelectorAll('.tw table').forEach(t=>{const hs=t.querySelectorAll('thead tr:last-child th');const L=[...hs].map(x=>x.textContent);t.querySelectorAll('tbody tr').forEach(r=>[...r.children].forEach((c,i)=>c.dataset.l=L[i]||''))});
+  document.querySelectorAll('#cri button').forEach(x=>x.onclick=()=>{CRI=x.dataset.c;desenha()});
+  document.querySelectorAll('#crm button').forEach(x=>x.onclick=()=>{CRM=x.dataset.c;desenha()});
+  document.querySelectorAll('#mpm button').forEach(x=>x.onclick=()=>{MAPA=x.dataset.m;desenha()});
+  {const sv=$('.mapa'),tip=$('#mtip');if(sv&&tip){const cx=sv.parentNode;
+    const mostra=(pth,ev)=>{const e=MAPA_E[+pth.dataset.i];if(!e)return;sv.querySelectorAll('path.on').forEach(x=>x.classList.remove('on'));pth.classList.add('on');
+      tip.innerHTML=`<b>${e.nome} · ${e.reg}</b><div>Leads<span>${nf(e.n)}</span></div><div>Qualificados<span>${nf(e.q)}</span></div><div>Tx qualificação<span>${P(e.tq,0)}</span></div><div>Conv. clique → lead<span>${P(e.cv,0)}</span></div><div>Investimento<span>${R(e.sp)}</span></div><div>Custo/lead qualif.<span>${R(e.cpq)}</span></div>`;
+      tip.hidden=false;const b=cx.getBoundingClientRect();let x=ev.clientX-b.left+14,y=ev.clientY-b.top+14;
+      x=Math.max(6,Math.min(x,b.width-tip.offsetWidth-6));y=Math.max(6,Math.min(y,b.height-tip.offsetHeight-6));tip.style.left=x+'px';tip.style.top=y+'px'};
+    const some=()=>{tip.hidden=true;sv.querySelectorAll('path.on').forEach(x=>x.classList.remove('on'))};
+    sv.addEventListener('mousemove',ev=>{const pth=ev.target.closest('path');pth?mostra(pth,ev):some()});
+    sv.addEventListener('click',ev=>{const pth=ev.target.closest('path');pth?mostra(pth,ev):some()});
+    sv.addEventListener('mouseleave',some)}}
+  {const ed=$('#ged');if(ed)ed.onclick=()=>{GED=!GED;desenha();$('.grp').scrollIntoView({block:'nearest'})};
+   const gf=$('#gf');if(gf){const tl=D.leads.length,its=()=>[...gf.querySelectorAll('.gi')],tps=()=>its().map(l=>l.dataset.t),vals=()=>its().map(l=>Math.max(0,Math.round(+l.querySelector('input').value||0)));
+    const soma=()=>{const t=vals().reduce((x,y)=>x+y,0);$('#gt').textContent=nf(t);$('#gpc').textContent=P(dv(t*100,tl),0);$('#gde').textContent=`(${nf(t)} de ${nf(tl)} leads)`};
+    // renumera os rótulos e só deixa remover quando há mais de um grupo do mesmo tipo
+    const liga=()=>{const ts=tps(),rs=grotulos(ts);its().forEach((l,i)=>{l.querySelector('span').textContent=rs[i];l.querySelector('input').oninput=soma;const x=l.querySelector('.gx');x.hidden=ts.filter(t=>t===l.dataset.t).length<2;x.onclick=()=>{l.remove();liga();soma()}})};
+    liga();
+    gf.querySelectorAll('[data-add]').forEach(bt=>bt.onclick=()=>{const t=bt.dataset.add,d=document.createElement('div');
+      d.innerHTML=`<label class="gi" data-t="${t}"><span></span><input type="number" min="0" inputmode="numeric" value=""><button type="button" class="gx" title="Remover grupo" aria-label="Remover grupo">×</button></label>`;
+      const novo=d.firstChild,mesmos=its().filter(l=>l.dataset.t===t),ult=mesmos[mesmos.length-1];
+      if(ult)ult.after(novo);else if(t==='q')$('#gl').prepend(novo);else $('#gl').appendChild(novo);liga();novo.querySelector('input').focus()});
+    gf.onsubmit=async e=>{e.preventDefault();const m=$('#gm');m.textContent='Salvando…';m.className='gm';
+      try{const r=await fetch('/api/grupos',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({pin:$('#gpin').value,membros:vals(),tipos:tps(),ids:its().map(l=>l.dataset.id||'')})});const j=await r.json();
+        if(!r.ok||!j.ok){m.textContent=j.erro||'Não consegui salvar';m.className='gm b';return}
+        GR={membros:j.membros,tipos:j.tipos,ids:j.ids,atualizado:j.atualizado,hist:j.hist};GED=false;desenha();$('.grp').scrollIntoView({block:'nearest'})}
+      catch(err){m.textContent='Sem conexão, tente de novo';m.className='gm b'}}}}
+}
+
+// menu de seções: um botão por bloco, rola até ele e marca o bloco visível
+const NOMES=[['Grupos','Grupos'],['Projeção','Projeção'],['Funil dia a dia','Dia a dia'],['Campanhas','Campanhas'],['Público quente','Quente × Frio'],['Vídeo × Estático','Vídeo × Estático'],['Páginas','Páginas'],['Origem','Origem'],['Faixa','Faturamento'],['Mapa','Mapa'],['Criativos','Criativos']];
+let OBS;
+function menu(){const secs=[...document.querySelectorAll('#app section')];let html='';
+  secs.forEach((sec,i)=>{const t=(sec.querySelector('h2')||{}).textContent||'';const n=i===0?'Funil':((NOMES.find(([k])=>t.startsWith(k))||[0,t.split('·')[0].trim()])[1]);
+    sec.id='s'+i;html+=`<a href="#s${i}" data-i="${i}">${n}</a>`});
+  const mn=$('#mn');mn.innerHTML=html;const a0=mn.querySelector('a');if(a0)a0.classList.add('on');
+  mn.onclick=e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();document.getElementById('s'+a.dataset.i).scrollIntoView({behavior:'smooth',block:'start'})};
+  if(OBS)OBS.disconnect();
+  OBS=new IntersectionObserver(es=>{for(const x of es)if(x.isIntersecting){const i=x.target.id.slice(1);mn.querySelectorAll('a').forEach(a=>a.classList.toggle('on',a.dataset.i===i));const on=mn.querySelector('a.on');if(on)on.scrollIntoView({block:'nearest',inline:'nearest'})}},{rootMargin:'-70px 0px -70% 0px'});
+  secs.forEach(s=>OBS.observe(s))}
+function quick(){const fim=D.cfg.fim;
+  if(F.a===D.cfg.inicio&&F.b===fim)return'tudo';if(F.a===HOJE&&F.b===HOJE)return'hoje';
+  const o=addD(HOJE,-1);if(F.a===o&&F.b===o)return'ontem';const s=addD(HOJE,-6);if(F.b===HOJE&&F.a===(s<D.cfg.inicio?D.cfg.inicio:s))return'7';return''}
+document.querySelectorAll('#qk button').forEach(x=>x.onclick=()=>{const q=x.dataset.q,fim=D.cfg.fim;
+  if(q==='tudo'){F.a=D.cfg.inicio;F.b=fim}else if(q==='hoje'){F.a=F.b=HOJE}else if(q==='ontem'){F.a=F.b=addD(HOJE,-1)}else{F.a=addD(HOJE,-6);F.b=HOJE}
+  if(F.a<D.cfg.inicio)F.a=D.cfg.inicio;$('#d0').value=F.a;$('#d1').value=F.b;desenha()});
+$('#ap').onclick=()=>{const a=$('#d0').value,b=$('#d1').value;if(a&&b&&a<=b){F.a=a;F.b=b;desenha()}};
+$('#rf').onclick=async()=>{const b=$('#rf');b.disabled=true;b.lastChild.textContent='Atualizando…';let ok=true;try{await carrega(1)}catch(e){ok=false}b.disabled=false;b.lastChild.textContent=ok?'Atualizar dados':'Não consegui baixar agora'};
+$('#app').addEventListener('click',e=>{const c=e.target.closest('td.cn');if(c)c.classList.toggle('full')});
+carrega().catch(e=>{$('#app').innerHTML='<div class="err">Não consegui carregar os dados.</div>';console.error(e)});
+</script>
+</body>
+</html>
