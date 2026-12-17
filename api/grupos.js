@@ -1,5 +1,6 @@
 // Contagem dos grupos de WhatsApp, digitada no próprio painel.
-// GET devolve a última contagem; POST (com o PIN) grava uma nova. Fica no Vercel Blob, fora do GitHub.
+// GET devolve a última contagem; POST grava uma nova. Fica no Vercel Blob, fora do GitHub.
+// O PIN é opcional: só é exigido se o projeto tiver a variável GRUPOS_PIN; sem ela, qualquer pessoa com o link do painel pode salvar.
 const { put, get } = require('@vercel/blob');
 const ARQ = 'grupos.json';
 
@@ -13,15 +14,17 @@ async function ler() {
 
 module.exports = async (req, res) => {
   res.setHeader('Cache-Control', 'no-store');
-  // editavel: só há como salvar quando o projeto tem o PIN e o Blob configurados
+  // editavel: só há como salvar quando o projeto tem o Blob configurado
+  // pin: true quando o projeto exige PIN para salvar (variável GRUPOS_PIN definida)
   // falta: o que ainda não está configurado no projeto (só os nomes, nunca os valores)
-  const falta = [!(process.env.GRUPOS_PIN || '').trim() && 'GRUPOS_PIN', !process.env.BLOB_READ_WRITE_TOKEN && 'BLOB_READ_WRITE_TOKEN'].filter(Boolean);
+  const pin = (process.env.GRUPOS_PIN || '').trim();
+  const falta = [!process.env.BLOB_READ_WRITE_TOKEN && 'BLOB_READ_WRITE_TOKEN'].filter(Boolean);
   const editavel = !falta.length;
-  if (req.method === 'GET') return res.status(200).json({ ...((await ler()) || {}), editavel, ...(falta.length ? { falta } : {}) });
+  if (req.method === 'GET') return res.status(200).json({ ...((await ler()) || {}), editavel, pin: !!pin, ...(falta.length ? { falta } : {}) });
   if (req.method !== 'POST') return res.status(405).json({ ok: false });
   const b = typeof req.body === 'string' ? JSON.parse(req.body || '{}') : (req.body || {});
-  const pin = (process.env.GRUPOS_PIN || '').trim();
-  if (!pin || String(b.pin || '').trim() !== pin) return res.status(401).json({ ok: false, erro: 'PIN incorreto' });
+  if (!editavel) return res.status(503).json({ ok: false, erro: 'Edição não configurada' });
+  if (pin && String(b.pin || '').trim() !== pin) return res.status(401).json({ ok: false, erro: 'PIN incorreto' });
   // Cada grupo: número de pessoas, tipo ('q' = leads qualificados, 'd' = desqualificados) e um id fixo (q1, d1…).
   // O id não muda quando outros grupos são criados ou removidos, e é por ele que o histórico é comparado.
   const tiposIn = Array.isArray(b.tipos) ? b.tipos : [], idsIn = Array.isArray(b.ids) ? b.ids : [];

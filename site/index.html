@@ -228,7 +228,7 @@ const ddmm=s=>s.slice(8,10)+'/'+s.slice(5,7);
 const ddmes=s=>s.slice(8,10)+'/'+['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'][+s.slice(5,7)-1];
 const addD=(s,n)=>{const d=new Date(s+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)};
 const ndias=(a,b)=>Math.round((new Date(b+'T12:00:00Z')-new Date(a+'T12:00:00Z'))/864e5)+1;
-let D,M,HOJE,F={a:null,b:null},CRI='VD',CRM='cpq',GR=null,GED=false,GAPI=false,BR=null,MAPA='tq',MAPA_E=[];
+let D,M,HOJE,F={a:null,b:null},CRI='VD',CRM='cpq',GR=null,GED=false,GAPI=false,GPIN=false,BR=null,MAPA='tq',MAPA_E=[];
 // tema
 try{const t=localStorage.getItem('rt-tema');if(t)document.documentElement.dataset.theme=t}catch(e){}
 $('#th').onclick=()=>{const r=document.documentElement;r.dataset.theme=r.dataset.theme==='light'?'dark':'light';try{localStorage.setItem('rt-tema',r.dataset.theme)}catch(e){}};
@@ -245,7 +245,7 @@ async function carrega(nc){
   const r=await fetch('data.json'+(nc?'?nc='+Date.now():''),{cache:nc?'no-store':'default'});
   D=await r.json();M=D.cfg.metas;HOJE=D.coleta.slice(0,10);
   // a contagem dos grupos só é editável onde existe a api/grupos (publicação na Vercel)
-  try{const rg=await fetch('/api/grupos',{cache:'no-store'});if(rg.ok){const g=await rg.json();GAPI=!!g.editavel;if(g&&Array.isArray(g.membros)&&g.membros.length)GR=g}}catch(e){}
+  try{const rg=await fetch('/api/grupos',{cache:'no-store'});if(rg.ok){const g=await rg.json();GAPI=!!g.editavel;GPIN=!!g.pin;if(g&&Array.isArray(g.membros)&&g.membros.length)GR=g}}catch(e){}
   if(!D.nomes.some(n=>/\[(VD|VID|VIDEO)\]/i.test(n)))CRI='IMG';
   if(!BR){try{const rb=await fetch('brasil.json');if(rb.ok)BR=await rb.json()}catch(e){}}
   $('#cap').textContent=ddmm(D.cfg.inicio)+' → '+ddmm(D.cfg.fim);
@@ -328,7 +328,7 @@ function desenha(){
    <div class="pb"><div class="v">${temH?P(dv(sm(fsai)*100,sm(fpk)),1):'—'}</div><div class="s">Taxa de saída <em>${temH?`(${nf(sm(fsai))} saíram · pico de ${nf(sm(fpk))})`:'(aparece a partir da 2ª contagem)'}</em></div>${temH?`<div class="s2">Qualificados ${P(dv(sm(fsai,'q')*100,sm(fpk,'q')),1)} (${nf(sm(fsai,'q'))} de ${nf(sm(fpk,'q'))}) · Desqualificados ${P(dv(sm(fsai,'d')*100,sm(fpk,'d')),1)} (${nf(sm(fsai,'d'))} de ${nf(sm(fpk,'d'))})</div>`:''}</div></div>
    ${GED?`<form class="ge" id="gf"><div class="gl" id="gl">${gs.map(lin).join('')}</div>
      <div class="ga"><button type="button" class="btn out" data-add="q">+ Grupo de qualificados</button><button type="button" class="btn out" data-add="d">+ Grupo de desqualificados</button></div>
-     <div class="ga"><input type="password" id="gpin" placeholder="PIN" autocomplete="off" inputmode="numeric"><button class="btn gold" type="submit">Salvar</button><span class="gm" id="gm"></span></div>
+     <div class="ga">${GPIN?'<input type="password" id="gpin" placeholder="PIN" autocomplete="off" inputmode="numeric">':''}<button class="btn gold" type="submit">Salvar</button><span class="gm" id="gm"></span></div>
      <div class="note" style="margin:10px 0 0">Digite quantas pessoas há em cada grupo hoje. Se abrir um grupo novo, crie o campo dele com os botões acima. O total, a entrada e a saída são calculados sozinhos e todos que abrem o painel passam a ver o número novo. A saída compara cada grupo com o maior número já registrado nele.</div></form>`:''}
    </section>`;}
 
@@ -507,7 +507,7 @@ function desenha(){
       const novo=d.firstChild,mesmos=its().filter(l=>l.dataset.t===t),ult=mesmos[mesmos.length-1];
       if(ult)ult.after(novo);else if(t==='q')$('#gl').prepend(novo);else $('#gl').appendChild(novo);liga();novo.querySelector('input').focus()});
     gf.onsubmit=async e=>{e.preventDefault();const m=$('#gm');m.textContent='Salvando…';m.className='gm';
-      try{const r=await fetch('/api/grupos',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({pin:$('#gpin').value,membros:vals(),tipos:tps(),ids:its().map(l=>l.dataset.id||'')})});const j=await r.json();
+      try{const r=await fetch('/api/grupos',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({pin:($('#gpin')||{}).value||'',membros:vals(),tipos:tps(),ids:its().map(l=>l.dataset.id||'')})});const j=await r.json();
         if(!r.ok||!j.ok){m.textContent=j.erro||'Não consegui salvar';m.className='gm b';return}
         GR={membros:j.membros,tipos:j.tipos,ids:j.ids,atualizado:j.atualizado,hist:j.hist};GED=false;desenha();$('.grp').scrollIntoView({block:'nearest'})}
       catch(err){m.textContent='Sem conexão, tente de novo';m.className='gm b'}}}}
